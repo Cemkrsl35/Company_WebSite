@@ -1,0 +1,223 @@
+{% extends 'base.html' %} {% load static %} {% load i18n %} {% load about %}
+{% block meta %} {% get_faq_seo_obj as obj %} {% include "components/base/meta.html" %} {% endblock %}
+{% block content %} {% get_faq_seo_obj as obj %} {% trans "SSS" as title %} {% include 'components/breadcrumb.html' with title=title %} {% include 'components/about/banner.html' %} 
+
+<!-- faq-area-start -->
+<section class="faq-area pb-80">
+  <div class="container">
+    <div class="tpfaq">
+      <div class="tpfaq__item mb-45">
+        <div class="accordion" id="accordionPanelsStayOpenExample">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="panelsStayOpen-heading-1">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#panelsStayOpen-collapse-1"
+                aria-expanded="true"
+                aria-controls="panelsStayOpen-collapse-1"
+              >
+                WT Agro’dan toptan ürün tedariki için nasıl teklif alabilirim?
+              </button>
+            </h2>
+            <div
+              id="panelsStayOpen-collapse-1"
+              class="accordion-collapse collapse show"
+              aria-labelledby="panelsStayOpen-heading-1"
+            >
+              <div class="accordion-body">
+                İhtiyacınızı ve hedef pazarınızı paylaşmanız yeterli. İletişim sayfamızdan
+                formu doldurarak veya satış ekibimize e‑posta ile ulaşarak ürün, miktar ve
+                ambalaj detaylarını iletin; teknik uygunluk ve stok teyidi sonrası size özel
+                fiyat teklifini aynı gün içinde paylaşıyoruz.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="panelsStayOpen-heading-2">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#panelsStayOpen-collapse-2"
+                aria-expanded="false"
+                aria-controls="panelsStayOpen-collapse-2"
+              >
+                Minimum sipariş miktarı (MOQ) nedir?
+              </button>
+            </h2>
+            <div
+              id="panelsStayOpen-collapse-2"
+              class="accordion-collapse collapse"
+              aria-labelledby="panelsStayOpen-heading-2"
+            >
+              <div class="accordion-body">
+                Ürün grubuna ve ambalaja göre değişir. Dökme ürünlerde genellikle 1 palet,
+                perakende ambalajlarda ise 3–5 paletten başlar. Projenize göre esnek MOQ
+                seçenekleri sunuyoruz.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="panelsStayOpen-heading-3">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#panelsStayOpen-collapse-3"
+                aria-expanded="false"
+                aria-controls="panelsStayOpen-collapse-3"
+              >
+                Hangi kalite belgelerine sahipsiniz?
+              </button>
+            </h2>
+            <div
+              id="panelsStayOpen-collapse-3"
+              class="accordion-collapse collapse"
+              aria-labelledby="panelsStayOpen-heading-3"
+            >
+              <div class="accordion-body">
+                WT Agro tedarik ağı BRCGS, IFS, ISO 22000, Halal ve Kosher gibi
+                uluslararası standartlarla uyumludur. Ürün bazında güncel sertifikaları
+                teklif aşamasında paylaşıyoruz.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="panelsStayOpen-heading-4">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#panelsStayOpen-collapse-4"
+                aria-expanded="false"
+                aria-controls="panelsStayOpen-collapse-4"
+              >
+                Özel marka (Private Label) üretim yapıyor musunuz?
+              </button>
+            </h2>
+            <div
+              id="panelsStayOpen-collapse-4"
+              class="accordion-collapse collapse"
+              aria-labelledby="panelsStayOpen-heading-4"
+            >
+              <div class="accordion-body">
+                Evet. Formülasyon, ambalaj tasarımı, etiketleme ve mevzuat uygunluğu dahil uçtan uca
+                PL çözümleri sunuyoruz. Numune onayı sonrası seri üretime geçiyoruz.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="panelsStayOpen-heading-5">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#panelsStayOpen-collapse-5"
+                aria-expanded="false"
+                aria-controls="panelsStayOpen-collapse-5"
+              >
+                Teslimat ve lojistik seçenekleriniz nelerdir?
+              </button>
+            </h2>
+            <div
+              id="panelsStayOpen-collapse-5"
+              class="accordion-collapse collapse"
+              aria-labelledby="panelsStayOpen-heading-5"
+            >
+              <div class="accordion-body">
+                FCA, EXW, FOB, CIF ve DDP dahil çeşitli Incoterms koşullarında sevkiyat yapıyoruz.
+                Karayolu, denizyolu ve intermodal çözümler ile optimum transit süresini planlıyoruz.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="panelsStayOpen-heading-6">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#panelsStayOpen-collapse-6"
+                aria-expanded="false"
+                aria-controls="panelsStayOpen-collapse-6"
+              >
+                Ödeme yöntemleri ve vade seçenekleri neler?
+              </button>
+            </h2>
+            <div
+              id="panelsStayOpen-collapse-6"
+              class="accordion-collapse collapse"
+              aria-labelledby="panelsStayOpen-heading-6"
+            >
+              <div class="accordion-body">
+                Akreditif (L/C), peşin havale ve belirli projelerde vade seçenekleri sunuyoruz.
+                Uygun yöntem, operasyon ve ülke riskine göre birlikte belirlenir.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="panelsStayOpen-heading-7">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#panelsStayOpen-collapse-7"
+                aria-expanded="false"
+                aria-controls="panelsStayOpen-collapse-7"
+              >
+                Numune ve kalite onay süreci nasıl işliyor?
+              </button>
+            </h2>
+            <div
+              id="panelsStayOpen-collapse-7"
+              class="accordion-collapse collapse"
+              aria-labelledby="panelsStayOpen-heading-7"
+            >
+              <div class="accordion-body">
+                Teknik şartnamenize göre ön numune gönderiyoruz. Duyusal ve laboratuvar testleri
+                onaylandıktan sonra üretim öncesi altın numune (golden sample) ile süreci sabitliyoruz.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="panelsStayOpen-heading-8">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#panelsStayOpen-collapse-8"
+                aria-expanded="false"
+                aria-controls="panelsStayOpen-collapse-8"
+              >
+                İade veya uygunsuzluk durumunda prosedürünüz nedir?
+              </button>
+            </h2>
+            <div
+              id="panelsStayOpen-collapse-8"
+              class="accordion-collapse collapse"
+              aria-labelledby="panelsStayOpen-heading-8"
+            >
+              <div class="accordion-body">
+                Tedarikçi uygunsuzlukları için CAPA süreci işletilir; ürün değişimi, yeniden üretim
+                veya iade seçenekleri sözleşme koşullarına göre uygulanır. Tüm süreç şeffaf şekilde
+                raporlanır.
+              </div>
+            </div>
+          </div>
+      
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- faq-area-end -->
+
+{% endblock %} {% block newsletter %}  {% endblock newsletter %}

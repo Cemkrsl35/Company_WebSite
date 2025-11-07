@@ -1,0 +1,41 @@
+{% load i18n %}
+{% load static %}
+
+<!-- about-area-strt -->
+<section class="about-area pt-70 grey-bg">
+    <div class="container">
+        <div class="tpabout__border pb-35">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <div class="tpsection mb-20">
+                        <h3 class="tpsection__title">
+                            {% blocktrans trimmed %}
+                            Ürün Kataloglarımızı incelediniz mi?
+                            {% endblocktrans %}
+                        </h3>
+                        <p>
+                            {% blocktrans trimmed %}
+                            Gurme ürünlerimizi detaylı incelemek için kataloglarımızı inceleyin. En taze, en seçkin ve
+                            en özgün tatları bir araya getirdik.
+                            {% endblocktrans %}
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="tpabout__title-img text-center mb-45">
+                        <img class="catalogs-img mb-25" src="{% static 'assets/img/banner/image.png' %}" alt="">
+                    </div>  
+                    <div class="text-center">
+                        <a href="{% url 'catalogs' %}" class="btn btn-success text-uppercase btn-lg">
+                            {% trans 'E-Katalogları İncele' %}
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+<!-- about-area-end -->

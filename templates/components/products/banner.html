@@ -1,0 +1,78 @@
+{% load static %} {% load i18n %}
+
+<!-- products-hero-start -->
+<section class="products-hero-area" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 80px 0;">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="products-hero-content text-center">
+          <!-- Hero Badge -->
+          <div class="hero-badge mb-4" style="display: inline-block;">
+            <span style="background: linear-gradient(135deg, #66B54F 0%, #4a8c3a 100%); color: white; padding: 8px 20px; border-radius: 50px; font-size: 0.9rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">
+              <i class="fas fa-leaf me-2"></i>{% trans "Modern Tarım Çözümleri" %}
+            </span>
+          </div>
+          
+          <!-- Main Title -->
+          <h1 class="products-hero-title mb-4" style="color: #2d2a6e; font-weight: 800; font-size: 3.5rem; line-height: 1.2; margin-bottom: 1.5rem;">
+            {% trans "WT Agro" %} <br>
+            <span style="background: linear-gradient(135deg, #66B54F 0%, #4a8c3a 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">{% trans "Ürün Kategorileri" %}</span>
+          </h1>
+          
+          <!-- Description -->
+          <p class="products-hero-desc mb-5" style="color: #6c757d; font-size: 1.25rem; line-height: 1.6; max-width: 800px; margin: 0 auto 2rem;">
+            {% blocktrans trimmed %}
+            Akıllı sulama sistemleri, damlama ve yağmurlama boruları, gübreleme üniteleri ve modern tarım ekipmanlarımızla; 
+            <strong>üretimden lojistiğe kadar ihtiyacınıza özel çözümler</strong> sunuyoruz.
+            {% endblocktrans %}
+          </p>
+          
+          <!-- Stats Row -->
+          <div class="row justify-content-center">
+            <div class="col-lg-3 col-md-6 mb-3">
+              <div class="stat-item" style="padding: 20px; background: white; border-radius: 12px; box-shadow: 0 4px 15px rgba(45, 42, 110, 0.1); transition: all 0.3s ease;">
+                <div style="color: #66B54F; font-size: 2rem; margin-bottom: 8px;">
+                  <i class="fas fa-industry"></i>
+                </div>
+                <h4 style="color: #2d2a6e; font-weight: 700; margin-bottom: 4px; font-size: 1.5rem;">12+</h4>
+                <p style="color: #6c757d; margin: 0; font-size: 0.9rem;">{% trans "Ürün Kategorisi" %}</p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-3">
+              <div class="stat-item" style="padding: 20px; background: white; border-radius: 12px; box-shadow: 0 4px 15px rgba(45, 42, 110, 0.1); transition: all 0.3s ease;">
+                <div style="color: #2196F3; font-size: 2rem; margin-bottom: 8px;">
+                  <i class="fas fa-tint"></i>
+                </div>
+                <h4 style="color: #2d2a6e; font-weight: 700; margin-bottom: 4px; font-size: 1.5rem;">100%</h4>
+                <p style="color: #6c757d; margin: 0; font-size: 0.9rem;">{% trans "Kaliteli Çözüm" %}</p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-3">
+              <div class="stat-item" style="padding: 20px; background: white; border-radius: 12px; box-shadow: 0 4px 15px rgba(45, 42, 110, 0.1); transition: all 0.3s ease;">
+                <div style="color: #FF9800; font-size: 2rem; margin-bottom: 8px;">
+                  <i class="fas fa-seedling"></i>
+                </div>
+                <h4 style="color: #2d2a6e; font-weight: 700; margin-bottom: 4px; font-size: 1.5rem;">15+</h4>
+                <p style="color: #6c757d; margin: 0; font-size: 0.9rem;">{% trans "Yıl Tecrübe" %}</p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-3">
+              <div class="stat-item" style="padding: 20px; background: white; border-radius: 12px; box-shadow: 0 4px 15px rgba(45, 42, 110, 0.1); transition: all 0.3s ease;">
+                <div style="color: #E91E63; font-size: 2rem; margin-bottom: 8px;">
+                  <i class="fas fa-award"></i>
+                </div>
+                <h4 style="color: #2d2a6e; font-weight: 700; margin-bottom: 4px; font-size: 1.5rem;">A+</h4>
+                <p style="color: #6c757d; margin: 0; font-size: 0.9rem;">{% trans "Kalite Sertifikası" %}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Decorative Elements -->
+  <div style="position: absolute; top: 20px; left: 50px; width: 100px; height: 100px; background: rgba(102, 181, 79, 0.1); border-radius: 50%; z-index: 1;"></div>
+  <div style="position: absolute; bottom: 30px; right: 80px; width: 60px; height: 60px; background: rgba(33, 150, 243, 0.1); border-radius: 50%; z-index: 1;"></div>
+</section>
+<!-- products-hero-end -->

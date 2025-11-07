@@ -1,0 +1,193 @@
+{% extends "base.html" %}
+{% load static %}
+{% load i18n %}
+{% load products %}
+
+
+{% block meta %}
+{% get_products_seo_obj as obj %}
+{% include "components/base/meta.html" %}
+{% endblock %}
+
+{% block content %}
+
+<!-- shop-area-start -->
+<section class="shop-area-start grey-bg pb-20 pt-20">
+   <div class="container">
+      <div class="row">
+         <div class="col-12">
+            <div class="tpshop__top">
+               <div class="tpshop__banner mb-30" style="padding: 60px 0; height: 300px; background-position: center;"
+                data-background="{% static 'assets/img/home/about.png' %}">
+                  <div class="tpshop__content text-center">
+                     <div class="d-inline-block px-4 py-3 rounded-3">
+                        <span class="text-white fw-bold text-uppercase small" style="letter-spacing:.8px; text-shadow: 0 1px 3px rgba(0,0,0,.5);">WT Agro</span>
+                        <h4 class="tpshop__content-title mb-10 text-white fw-bold" style="font-size: 36px; line-height: 1.2; text-shadow: 0 3px 12px rgba(0,0,0,.6);">Ürünlerimiz</h4>
+                        <p class="mb-0 text-white" style="font-size: 16px; line-height: 1.7; font-weight: 500; text-shadow: 0 2px 8px rgba(0,0,0,.55);">Akıllı sulama sistemleri, damlama ve yağmurlama boruları, gübreleme üniteleri ve modern tarım ekipmanlarımızla; üretimden lojistiğe kadar ihtiyacınıza özel çözümler sunuyoruz!</p>
+                     </div>
+                  </div>   
+               </div>
+               <div class="product__filter-content mb-40">
+                  <div class="row align-items-center">
+                     <div class="col-sm-4">
+                        <div class="product__item-count">
+                           <span>
+                              {% blocktrans trimmed %}
+                              Toplam {{objects_count}} adet ürün gösteriliyor.
+                              {% endblocktrans %}
+                           </span>
+                        </div>
+                     </div>
+                     <div class="col-sm-4">
+                        <div
+                           class="tpproductnav tpnavbar product-filter-nav d-flex align-items-center justify-content-center">
+                           <nav>
+                              <div class="nav nav-tabs" id="nav-tab" role="tablist">
+                                 <button class="nav-link" id="nav-all-tab" data-bs-toggle="tab"
+                                    data-bs-target="#nav-all" type="button" role="tab" aria-controls="nav-all"
+                                    aria-selected="false">
+                                    <i>
+                                       <svg width="22" height="16" viewBox="0 0 22 16" fill="none"
+                                          xmlns="http://www.w3.org/2000/svg">
+                                          <path
+                                             d="M2 4C3.10457 4 4 3.10457 4 2C4 0.89543 3.10457 0 2 0C0.89543 0 0 0.89543 0 2C0 3.10457 0.89543 4 2 4Z"
+                                             fill="currentColor" />
+                                          <path
+                                             d="M2 10C3.10457 10 4 9.10457 4 8C4 6.89543 3.10457 6 2 6C0.89543 6 0 6.89543 0 8C0 9.10457 0.89543 10 2 10Z"
+                                             fill="currentColor" />
+                                          <path
+                                             d="M2 16C3.10457 16 4 15.1046 4 14C4 12.8954 3.10457 12 2 12C0.89543 12 0 12.8954 0 14C0 15.1046 0.89543 16 2 16Z"
+                                             fill="currentColor" />
+                                          <path
+                                             d="M8 4C9.10457 4 10 3.10457 10 2C10 0.89543 9.10457 0 8 0C6.89543 0 6 0.89543 6 2C6 3.10457 6.89543 4 8 4Z"
+                                             fill="currentColor" />
+                                          <path
+                                             d="M8 10C9.10457 10 10 9.10457 10 8C10 6.89543 9.10457 6 8 6C6.89543 6 6 6.89543 6 8C6 9.10457 6.89543 10 8 10Z"
+                                             fill="currentColor" />
+                                          <path
+                                             d="M8 16C9.10457 16 10 15.1046 10 14C10 12.8954 9.10457 12 8 12C6.89543 12 6 12.8954 6 14C6 15.1046 6.89543 16 8 16Z"
+                                             fill="currentColor" />
+                                          <path
+                                             d="M14 4C15.1046 4 16 3.10457 16 2C16 0.89543 15.1046 0 14 0C12.8954 0 12 0.89543 12 2C12 3.10457 12.8954 4 14 4Z"
+                                             fill="currentColor" />
+                                          <path
+                                             d="M14 10C15.1046 10 16 9.10457 16 8C16 6.89543 15.1046 6 14 6C12.8954 6 12 6.89543 12 8C12 9.10457 12.8954 10 14 10Z"
+                                             fill="currentColor" />
+                                          <path
+                                             d="M14 16C15.1046 16 16 15.1046 16 14C16 12.8954 15.1046 12 14 12C12.8954 12 12 12.8954 12 14C12 15.1046 12.8954 16 14 16Z"
+                                             fill="currentColor" />
+                                          <path
+                                             d="M20 4C21.1046 4 22 3.10457 22 2C22 0.89543 21.1046 0 20 0C18.8954 0 18 0.89543 18 2C18 3.10457 18.8954 4 20 4Z"
+                                             fill="currentColor" />
+                                          <path
+                                             d="M20 10C21.1046 10 22 9.10457 22 8C22 6.89543 21.1046 6 20 6C18.8954 6 18 6.89543 18 8C18 9.10457 18.8954 10 20 10Z"
+                                             fill="currentColor" />
+                                          <path
+                                             d="M20 16C21.1046 16 22 15.1046 22 14C22 12.8954 21.1046 12 20 12C18.8954 12 18 12.8954 18 14C18 15.1046 18.8954 16 20 16Z"
+                                             fill="currentColor" />
+                                       </svg>
+                                    </i>
+                                 </button>
+                                 <button class="nav-link active" id="nav-popular-tab" data-bs-toggle="tab"
+                                    data-bs-target="#nav-popular" type="button" role="tab" aria-controls="nav-popular"
+                                    aria-selected="true">
+                                    <i>
+                                       <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                          xmlns="http://www.w3.org/2000/svg">
+                                          <path
+                                             d="M2 4C3.10457 4 4 3.10457 4 2C4 0.89543 3.10457 0 2 0C0.89543 0 0 0.89543 0 2C0 3.10457 0.89543 4 2 4Z"
+                                             fill="currentColor" />
+                                          <path
+                                             d="M2 10C3.10457 10 4 9.10457 4 8C4 6.89543 3.10457 6 2 6C0.89543 6 0 6.89543 0 8C0 9.10457 0.89543 10 2 10Z"
+                                             fill="currentColor" />
+                                          <path
+                                             d="M2 16C3.10457 16 4 15.1046 4 14C4 12.8954 3.10457 12 2 12C0.89543 12 0 12.8954 0 14C0 15.1046 0.89543 16 2 16Z"
+                                             fill="currentColor" />
+                                          <path
+                                             d="M8 4C9.10457 4 10 3.10457 10 2C10 0.89543 9.10457 0 8 0C6.89543 0 6 0.89543 6 2C6 3.10457 6.89543 4 8 4Z"
+                                             fill="currentColor" />
+                                          <path
+                                             d="M8 10C9.10457 10 10 9.10457 10 8C10 6.89543 9.10457 6 8 6C6.89543 6 6 6.89543 6 8C6 9.10457 6.89543 10 8 10Z"
+                                             fill="currentColor" />
+                                          <path
+                                             d="M8 16C9.10457 16 10 15.1046 10 14C10 12.8954 9.10457 12 8 12C6.89543 12 6 12.8954 6 14C6 15.1046 6.89543 16 8 16Z"
+                                             fill="currentColor" />
+                                          <path
+                                             d="M14 4C15.1046 4 16 3.10457 16 2C16 0.89543 15.1046 0 14 0C12.8954 0 12 0.89543 12 2C12 3.10457 12.8954 4 14 4Z"
+                                             fill="currentColor" />
+                                          <path
+                                             d="M14 10C15.1046 10 16 9.10457 16 8C16 6.89543 15.1046 6 14 6C12.8954 6 12 6.89543 12 8C12 9.10457 12.8954 10 14 10Z"
+                                             fill="currentColor" />
+                                          <path
+                                             d="M14 16C15.1046 16 16 15.1046 16 14C16 12.8954 15.1046 12 14 12C12.8954 12 12 12.8954 12 14C12 15.1046 12.8954 16 14 16Z"
+                                             fill="currentColor" />
+                                       </svg>
+                                    </i>
+                                 </button>
+                              </div>
+                           </nav>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+              {% if objects_count == 0 %}
+              <div class="row">
+                 <div class="col-12 text-center mb-50">
+                    <div class="tpproduct__empty-state py-5 px-4 rounded-4" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); border: 1px solid #dee2e6; box-shadow: 0 4px 15px rgba(0,0,0,.08);">
+                       <div class="mb-4">
+                          <i class="fas fa-seedling text-success" style="font-size: 64px; opacity: 0.7;"></i>
+                       </div>
+                       <h4 class="mb-3 text-dark fw-bold">Bu kategoride henüz ürün bulunmuyor</h4>
+                       <p class="text-muted mb-4" style="font-size: 16px; max-width: 500px; margin: 0 auto;">
+                          Aradığınız kategoride şu anda mevcut ürün bulunmamaktadır. Diğer kategorilerimizi inceleyebilir veya bizimle iletişime geçebilirsiniz.
+                       </p>
+                     
+                    </div>
+                 </div>
+              </div>
+              {% endif %}
+               <div class="tab-content" id="nav-tabContent">
+                  <div class="tab-pane fade" id="nav-all" role="tabpanel" aria-labelledby="nav-all-tab">
+                     <div
+                        class="row row-cols-xxl-4 row-cols-xl-4 row-cols-lg-3 row-cols-md-3 row-cols-sm-2 row-cols-1 tpproduct__shop-item justify-content-center align-items-center">
+                        {% for product_item in page_obj %}
+                        <div class="col">
+                           {% include 'components/products/product-item.html' with product_item=product_item %}
+                        </div>
+                        {% endfor %}
+                     </div>
+                  </div>
+                  <div class="tab-pane fade show active whight-product" id="nav-popular" role="tabpanel"
+                     aria-labelledby="nav-popular-tab">
+                     <div
+                        class="row row-cols-xxl-3 row-cols-xl-3 row-cols-lg-3 row-cols-md-3 row-cols-sm-2 row-cols-1 tpproduct__shop-item justify-content-center align-items-center">
+                        {% for product_item in page_obj %}
+                        <div class="col">
+                           {% include 'components/products/product-item.html' with product_item=product_item %}
+                        </div>
+                        {% endfor %}
+                     </div>
+                  </div>
+               </div>
+
+               {% include 'components/pagination.html' %}
+
+            </div>
+         </div>
+      </div>
+
+      {% include 'components/products/product-categories.html' %}
+
+      <h3 class="text-center mt-30">
+         {% blocktrans trimmed %}
+         Ürünlerimiz hakkinda daha fazla bilgi almak için <br><strong>bize ulaşabilirsiniz!</strong>
+         {% endblocktrans %}
+      </h3>
+   </div>
+</section>
+<!-- shop-area-end -->
+
+{% include 'components/products/catalogs.html' %}
+
+
+{% endblock %}

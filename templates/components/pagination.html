@@ -1,0 +1,37 @@
+{% if is_paginated %}
+
+<div class="basic-pagination text-center mt-35">
+    <nav>
+        <ul>
+            {% if page_obj.has_previous %}
+
+            <li>
+                <a href="?{{ queries.urlencode }}&amp;page={{ page_obj.previous_page_number }}{{section_selector}}">
+                    <i class="icon-chevrons-left"></i>
+                </a>
+            </li>
+            {% endif %}
+            {% for i in paginator.page_range %}
+            {% if i <= page_obj.number|add:2 and i >= page_obj.number|add:-2 %}
+            {% if page_obj.number == i %}
+            <li>
+                <span class="current">{{ i }}</span>
+            </li>
+            {% else %}
+            <li>
+                <a href="?{{ queries.urlencode }}&amp;page={{ i }}{{section_selector}}">{{i}}</a>
+            </li>
+            {% endif %}
+            {% endif %}
+            {% endfor %}
+            {% if page_obj.has_next %}
+            <li>
+                <a href="?{{ queries.urlencode }}&amp;page={{ page_obj.next_page_number }}{{section_selector}}">
+                    <i class="icon-chevrons-right"></i>
+                </a>
+            </li>
+            {% endif %}
+        </ul>
+    </nav>
+</div>
+{% endif %}

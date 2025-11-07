@@ -1,0 +1,51 @@
+{% load i18n %}
+{% load static %}
+{% load products %}
+
+<!-- mobile-menu-area -->
+<div id="header-sticky-2" class="tpmobile-menu d-xl-none">
+    <div class="container-fluid">
+        <div class="row align-items-center">
+            <div class="col-lg-4 col-md-4 col-3 col-sm-3">
+                <div class="mobile-menu-icon">
+                    <button class="tp-menu-toggle"><i class="icon-menu1"></i></button>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-6 col-sm-4">
+                <div class="header__logo text-center">
+                    <a href="{% url 'home' %}">
+                        <img src="{% static 'assets/img/logo/logo.png' %}" alt="logo" style="height:70px;">
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-3 col-sm-5">
+                <div class="header__info d-flex align-items-center">
+                    {% include 'components/base/language_dropdown.html' with in_navbar=True %}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="body-overlay"></div>
+<!-- mobile-menu-area-end -->
+
+<!-- sidebar-menu-area -->
+<div class="tpsideinfo">
+    <button class="tpsideinfo__close">{% trans 'Kapat' %} <i class="fal fa-times ml-10"></i></button>
+    <div class="tpsideinfo__search text-center pt-35">
+        <form action="{% url 'products' %}" method="get">
+            <input type="text" name="search" placeholder="{% trans 'Ürün Ara' %}">
+            <button><i class="icon-search"></i></button>
+        </form>
+    </div>
+    <div class="tpsideinfo__nabtab">
+        <div class="mobile-menu"></div>
+        <div class="tpsidebar-categories">
+            <ul>
+                <li><a href="{% url 'faq' %}">{% trans 'SSS' %}</a></li>
+                <li><a href="#">{% trans 'Kariyer' %}</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+<!-- sidebar-menu-area-end -->

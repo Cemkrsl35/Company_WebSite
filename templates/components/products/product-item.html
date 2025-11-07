@@ -1,0 +1,25 @@
+{% load static %}
+{% load i18n %}
+
+<div class="tpproduct p-relative mb-20 product-card-enhanced">
+    <div class="tpproduct__thumb p-relative text-center product-image-container-simple">
+        {% if product_item.image %}
+        <img src="{{product_item.image.url}}" alt="{{product_item.title}}" class="product-image-clean">
+        {% else %}
+        <div class="product-no-image-simple">
+            <i class="fas fa-seedling"></i>
+            <span>Ürün Resmi</span>
+        </div>
+        {% endif %}
+    </div>
+    <div class="tpproduct__content product-content-enhanced">
+        <div class="product-category-wrapper">
+            <span class="tpproduct__content-weight product-category">
+                <a href="{{product_item.category.get_absolute_url}}">{{product_item.category.title}}</a>
+            </span>
+        </div>
+        <h4 class="tpproduct__title product-title-enhanced">
+            {{product_item.title}}
+        </h4>
+    </div>
+</div>

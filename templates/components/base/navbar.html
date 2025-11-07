@@ -1,0 +1,68 @@
+{% load i18n %}
+{% load static %}
+{% load products %}
+
+<div id="header-sticky" class="header__main-area d-none d-xl-block">
+    <div class="container">
+        <div class="header__for-megamenu p-relative">
+            <div class="row align-items-center">
+                <div class="col-xl-3">
+                    <div class="header__logo">
+                        <a href="{% url 'home' %}">
+                            <img src="{% static 'assets/img/logo/logo.png' %}" alt="logo" style="height:70px;">
+                        </a>
+                    </div>
+                </div>
+                <div class="col-xl-6">
+                    <div class="header__menu main-menu text-center">
+                        <nav id="mobile-menu">
+                            <ul>
+                                <li class="has-dropdown">
+                                    <a href="#">WT Agro</a>
+                                    <ul class="sub-menu">
+                                        <li><a href="{% url 'about' %}">{% trans 'Hakkımızda' %}</a></li>
+                                   
+                                        <li><a href="{% url 'faq' %}">{% trans 'SSS' %}</a></li>
+                                    </ul>
+                                </li>
+                                <li class="has-dropdown">
+                                    <a href="{% url 'product_categories' %}">{% trans 'Ürünlerimiz' %}</a>
+                                    <ul class="sub-menu">
+                                        <li><a href="{% url 'product_list_by_category' category_slug='tulumbalar-ve-klapeler' %}    ">Tulumbalar ve Klapeler</a></li>
+                                        <li><a href="{% url 'product_list_by_category' category_slug='yagmurlama-borulari-ve-kangal-borular' %}">Yağmurlama Boruları ve Kangal Borular</a></li>
+                                        <li><a href="{% url 'product_list_by_category' category_slug='damlama-borulari-ve-bahce-hortumlari' %}">Damlama Boruları ve Bahçe Hortumları</a></li>
+                                        <li><a href="{% url 'product_list_by_category' category_slug='yagmurlama-sulama-ek-parcalar' %}">Yağmurlama Sulama Ek Parçalar</a></li>
+                                        <li><a href="{% url 'product_list_by_category' category_slug='sprinkler' %}">Sprinkler</a></li>
+                                        <li><a href="{% url 'product_list_by_category' category_slug='damlama-sulama-ek-parcalar' %}">Damlama Sulama Ek Parçalar</a></li>
+                                        <li><a href="{% url 'product_list_by_category' category_slug='baglanti-ek-parcalar' %}">Bağlantı Ek Parçalar</a></li>
+                                        <li><a href="{% url 'product_list_by_category' category_slug='vanalar' %}">Vanalar</a></li>
+                                        <li><a href="{% url 'product_list_by_category' category_slug='gubreleme-ve-filtreleme' %}">Gübreleme ve Filtreleme</a></li>
+                                        <li><a href="{% url 'product_list_by_category' category_slug='kaplin-baglanti-parcalari' %}">Kaplin Bağlantı Parçaları</a></li>
+                                        <li><a href="{% url 'product_list_by_category' category_slug='peyzaj-sulama-sistemleri-ve-ek-parcalari' %}">Peyzaj Sulama Sistemleri ve Ek Parçaları</a></li>
+                                        <li><a href="{% url 'product_list_by_category' category_slug='hortum-yayma-ve-sarma-ekipmanlari' %}">Hortum Yayma ve Sarma Ekipmanları</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="{% url 'catalogs' %}">{% trans 'Kataloglar' %}</a></li>
+                                
+                                <li><a href="{% url 'contact' %}">{% trans 'İletişim' %}</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+                <div class="col-xl-3">
+                    <div class="header__info d-flex align-items-center">
+                        <form action="{% url 'products' %}" method="get">
+                            <div class="input-group w-100">
+                                <input type="text" name="search" class="form-control"
+                                    placeholder="{% trans 'Ürün Ara' %}" value="{{request.GET.search}}">
+                                <button type="submit" class="btn">
+                                    <i class="fa fa-search"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,127 @@
+{% extends 'base.html' %}
+{% load static %}
+{% load i18n %}
+{% load about %}
+
+{% block meta %}
+{% get_about_history_seo_obj as obj %}
+{% include "components/base/meta.html" %}
+{% endblock %}
+
+
+{% block content %}
+{% get_about_history_seo_obj as obj %}
+
+{% trans "Tarihçe" as title %}
+{% include 'components/breadcrumb.html' with title=title %}
+
+{% include 'components/about/banner.html' %}
+
+{% include 'components/about/image_section.html' %}
+
+<div class="container py-5">
+   <div class="timeline">
+      <div class="timeline-item left">
+         <div class="timeline-badge">1981</div>
+         <div class="timeline-panel">
+            <h5 class="fw-semibold mb-3">
+               Göztepe Soğuk Hava Tesisleri A.Ş. <br>
+            </h5>
+            <h6>
+               {% blocktrans trimmed %}
+               İnegöl/Bursa'da kuruldu.
+               {% endblocktrans %}
+            </h6>
+         </div>
+      </div>
+      <div class="timeline-item right">
+         <div class="timeline-badge">1994</div>
+         <div class="timeline-panel">
+            <h4 class="fw-semibold mb-3">Fine Food Gıda A.Ş.</h4>
+            <h6>
+               {% blocktrans trimmed %}
+               Bursa'da kuruldu.
+               {% endblocktrans %}
+            </h6>
+         </div>
+      </div>
+      <div class="timeline-item left">
+         <div class="timeline-badge">1996</div>
+         <div class="timeline-panel">
+            <h4 class="fw-semibold mb-3">
+               {% trans 'Marmaracık/Yenişehir Üretim Tesisi' %}
+            </h4>
+            <h6>
+               {% trans 'Devreye alındı.' %}
+            </h6>
+         </div>
+      </div>
+      <div class="timeline-item right">
+         <div class="timeline-badge">2005</div>
+         <div class="timeline-panel">
+            <h4 class="fw-semibold mb-3">
+               {% trans 'Uluköy/Yenişehir Üretim Tesisi' %}
+            </h4>
+            <h6>
+               {% blocktrans trimmed %}
+               Devreye alındı. Dondurulmuş sebze üretim kapasitesi arttırıldı.
+               {% endblocktrans %}
+            </h6>
+         </div>
+      </div>
+      <div class="timeline-item left">
+         <div class="timeline-badge">2025</div>
+         <div class="timeline-panel">
+            <h4 class="fw-semibold mb-3">FINE FOOD PAZARLAMA LTD. ŞTİ.</h4>
+            <h6>
+               {% trans 'Kuruldu.' %}
+            </h6>
+         </div>
+      </div>
+      <div class="timeline-item right">
+         <div class="timeline-badge">2012</div>
+         <div class="timeline-panel">
+            <h4 class="fw-semibold mb-3">
+               {% trans 'Fine Food Gıda Lojistik A.Ş.' %}
+            </h4>
+            <h6>
+               {% blocktrans trimmed %}
+               İstanbul'da kuruldu.
+               {% endblocktrans %}
+            </h6>
+         </div>
+      </div>
+      <div class="timeline-item left">
+         <div class="timeline-badge">2025</div>
+         <div class="timeline-panel">
+            <h4 class="fw-semibold mb-3">{% trans 'Emirdağ/Afyonkarahisar Üretim Tesisi' %}</h4>
+            <h6>
+               {% blocktrans trimmed %}
+               Devreye Alındı. Dondurulmuş Parmak Patates Üretimi Başladı.
+               {% endblocktrans %}
+            </h6>
+         </div>
+      </div>
+   </div>
+</div>
+
+<!-- about-area-start -->
+<section class="about-area pt-25 pb-25">
+   <div class="container">
+      {{obj.content|safe}}
+   </div>
+</section>
+<!-- about-area-end -->
+
+{% include 'components/about/facilities.html' %}
+
+{% endblock %}
+
+{% block newsletter %}
+{% include "components/base/newsletter.html" %}
+{% endblock newsletter %}
+
+
+{% block custom-css %}
+<link rel="stylesheet" href="{% static 'assets/css/timeline.css' %}">
+{% endblock custom-css %}

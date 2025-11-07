@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% load i18n %}
+{% load gdpr_page %}
+
+{% block meta %}
+{% get_gdpr_obj as obj %}
+{% include "components/base/meta.html" %}
+{% endblock %}
+
+
+{% block content %}
+{% get_gdpr_obj as gdpr %}
+<section class="contact-us-area default-padding">
+    <div class="container">
+        <div class="contact-items">
+            {{ gdpr.content|safe }}
+        </div>
+    </div>
+</section>
+
+{% endblock content %}

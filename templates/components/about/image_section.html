@@ -1,0 +1,114 @@
+{% load static %}
+{% load i18n %}
+
+<!-- values-section-start -->
+<section class="values-section" style="background: #ffffff; padding: 80px 0;">
+    <div class="container">
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-8 text-center">
+                <h2 style="color: #2d2a6e; font-weight: 700; font-size: 2.5rem; margin-bottom: 1rem;">
+                    {% trans "Değerlerimiz" %}
+                </h2>
+                <p style="color: #6c757d; font-size: 1.1rem; line-height: 1.6;">
+                    {% blocktrans trimmed %}
+                    WT Agro olarak, modern tarım teknolojileri alanında sürdürülebilir çözümler sunarak 
+                    çiftçilerimizin başarısına katkıda bulunuyoruz.
+                    {% endblocktrans %}
+                </p>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="value-card" style="background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); border: 1px solid #e0e6ed; border-radius: 16px; padding: 40px 30px; text-align: center; height: 100%; box-shadow: 0 8px 25px rgba(45, 42, 110, 0.1); transition: all 0.3s ease;">
+                    <div class="value-icon mb-4">
+                        <i class="fas fa-leaf" style="font-size: 3rem; color: #66B54F; text-shadow: 0 2px 4px rgba(102, 181, 79, 0.2);"></i>
+                    </div>
+                    <h4 style="color: #2d2a6e; font-weight: 700; margin-bottom: 1rem;">{% trans "Sürdürülebilirlik" %}</h4>
+                    <p style="color: #6c757d; line-height: 1.6; margin: 0;">
+                        {% blocktrans trimmed %}
+                        Çevre dostu teknolojiler ile doğaya saygılı üretim anlayışını benimsiyor, 
+                        gelecek nesillere yaşanabilir bir dünya bırakıyoruz.
+                        {% endblocktrans %}
+                    </p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="value-card" style="background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); border: 1px solid #e0e6ed; border-radius: 16px; padding: 40px 30px; text-align: center; height: 100%; box-shadow: 0 8px 25px rgba(45, 42, 110, 0.1); transition: all 0.3s ease;">
+                    <div class="value-icon mb-4">
+                        <i class="fas fa-lightbulb" style="font-size: 3rem; color: #FF9800; text-shadow: 0 2px 4px rgba(255, 152, 0, 0.2);"></i>
+                    </div>
+                    <h4 style="color: #2d2a6e; font-weight: 700; margin-bottom: 1rem;">{% trans "İnovasyon" %}</h4>
+                    <p style="color: #6c757d; line-height: 1.6; margin: 0;">
+                        {% blocktrans trimmed %}
+                        Araştırma ve geliştirme faaliyetlerimizle tarım sektöründe yenilikçi çözümler sunuyor, 
+                        teknolojinin gücünü tarımla buluşturuyoruz.
+                        {% endblocktrans %}
+                    </p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="value-card" style="background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); border: 1px solid #e0e6ed; border-radius: 16px; padding: 40px 30px; text-align: center; height: 100%; box-shadow: 0 8px 25px rgba(45, 42, 110, 0.1); transition: all 0.3s ease;">
+                    <div class="value-icon mb-4">
+                        <i class="fas fa-award" style="font-size: 3rem; color: #2196F3; text-shadow: 0 2px 4px rgba(33, 150, 243, 0.2);"></i>
+                    </div>
+                    <h4 style="color: #2d2a6e; font-weight: 700; margin-bottom: 1rem;">{% trans "Kalite" %}</h4>
+                    <p style="color: #6c757d; line-height: 1.6; margin: 0;">
+                        {% blocktrans trimmed %}
+                        Üretimden müşteri hizmetlerine kadar her aşamada en yüksek kalite standartlarını uygulayarak, 
+                        müşteri memnuniyetini ön planda tutuyoruz.
+                        {% endblocktrans %}
+                    </p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="value-card" style="background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); border: 1px solid #e0e6ed; border-radius: 16px; padding: 40px 30px; text-align: center; height: 100%; box-shadow: 0 8px 25px rgba(45, 42, 110, 0.1); transition: all 0.3s ease;">
+                    <div class="value-icon mb-4">
+                        <i class="fas fa-users" style="font-size: 3rem; color: #E91E63; text-shadow: 0 2px 4px rgba(233, 30, 99, 0.2);"></i>
+                    </div>
+                    <h4 style="color: #2d2a6e; font-weight: 700; margin-bottom: 1rem;">{% trans "Müşteri Odaklılık" %}</h4>
+                    <p style="color: #6c757d; line-height: 1.6; margin: 0;">
+                        {% blocktrans trimmed %}
+                        Çiftçilerimizin ihtiyaçlarını anlayarak onlara özel çözümler geliştiriyor, 
+                        başarılarına ortak olmaktan gurur duyuyoruz.
+                        {% endblocktrans %}
+                    </p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="value-card" style="background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); border: 1px solid #e0e6ed; border-radius: 16px; padding: 40px 30px; text-align: center; height: 100%; box-shadow: 0 8px 25px rgba(45, 42, 110, 0.1); transition: all 0.3s ease;">
+                    <div class="value-icon mb-4">
+                        <i class="fas fa-handshake" style="font-size: 3rem; color: #795548; text-shadow: 0 2px 4px rgba(121, 85, 72, 0.2);"></i>
+                    </div>
+                    <h4 style="color: #2d2a6e; font-weight: 700; margin-bottom: 1rem;">{% trans "Güvenilirlik" %}</h4>
+                    <p style="color: #6c757d; line-height: 1.6; margin: 0;">
+                        {% blocktrans trimmed %}
+                        Yılların deneyimi ile kazandığımız güven sayesinde, müşterilerimizle uzun vadeli 
+                        iş ortaklıkları kuruyoruz.
+                        {% endblocktrans %}
+                    </p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="value-card" style="background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); border: 1px solid #e0e6ed; border-radius: 16px; padding: 40px 30px; text-align: center; height: 100%; box-shadow: 0 8px 25px rgba(45, 42, 110, 0.1); transition: all 0.3s ease;">
+                    <div class="value-icon mb-4">
+                        <i class="fas fa-globe-americas" style="font-size: 3rem; color: #00BCD4; text-shadow: 0 2px 4px rgba(0, 188, 212, 0.2);"></i>
+                    </div>
+                    <h4 style="color: #2d2a6e; font-weight: 700; margin-bottom: 1rem;">{% trans "Global Vizyon" %}</h4>
+                    <p style="color: #6c757d; line-height: 1.6; margin: 0;">
+                        {% blocktrans trimmed %}
+                        Yerel deneyimimizi global standartlarla birleştirerek, dünya çapında rekabet edebilir 
+                        çözümler sunuyoruz.
+                        {% endblocktrans %}
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- values-section-end -->

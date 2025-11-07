@@ -1,0 +1,71 @@
+{% load i18n %}
+{% load static %}
+
+<!-- about-area-start -->
+<section class="about-area pt-100 pb-60">
+   <div class="container">
+      <div class="row align-items-center">
+         <div class="col-lg-6">
+            <div class="tpabout__inner p-relative mb-30">
+               {# Video yerine responsive görsel #}
+               <a href="{% url 'about' %}" class="block">
+                  <picture>
+                     {# İstersen webp ekleyebilirsin: <source srcset="{% static 'images/wt-agro/about-hero.webp' %}" type="image/webp"> #}
+                     <img
+                        src="{% static 'assets/img/home/about.png' %}"
+                        alt="{% trans 'Akıllı sulama ve modern tarım otomasyonunu gösteren görsel' %}"
+                        width="960" height="640"
+                        style="width:100%;height:auto;border-radius:12px;object-fit:cover;">
+                  </picture>
+               </a>
+            </div>
+         </div>
+
+         <div class="col-lg-6">
+            <div class="tpabout__inner-2 mb-30">
+               <div class="tpabout__inner-tag mb-10">
+                  <span>{% trans 'WT AGRO HAKKINDA' %}</span>
+               </div>
+
+               <h3 class="tpabout__inner-title-2 mb-25">
+                  {% trans 'Önce Verimlilik ve Sürdürülebilirlik!' %}
+               </h3>
+
+               <p>
+                  {% blocktrans trimmed %}
+                  WT Agro; modern tarımda verimliliği artırmak ve su, enerji ile gübre tüketimini
+                  optimize etmek için akıllı sulama, sensör tabanlı izleme ve otomasyon çözümleri sunar.
+                  Damlama ve yağmurlama hatlarından gübreleme (fertigasyon) ünitelerine, pompa–vana
+                  kontrolünden uzaktan izlemeye kadar uçtan uca projeler geliştirir; keşif–kurulum–eğitim
+                  ve satış sonrası destekle üreticinin yanında yer alır.
+                  {% endblocktrans %}
+               </p>
+
+               <div class="tpabout__inner-list">
+                  <ul>
+                     <li><i class="icon-check" aria-hidden="true"></i>
+                        {% trans 'Akıllı sulama: sensör verisiyle doğru zaman–doğru miktar.' %}
+                     </li>
+                     <li><i class="icon-check" aria-hidden="true"></i>
+                        {% trans 'Fertigasyon ve otomasyon: pompa, vana, hat basıncı ve reçete kontrolü.' %}
+                     </li>
+                     <li><i class="icon-check" aria-hidden="true"></i>
+                        {% trans 'Dayanıklı hat çözümleri: damlama & yağmurlama boruları ve aksesuarları.' %}
+                     </li>
+                     <li><i class="icon-check" aria-hidden="true"></i>
+                        {% trans 'Keşif–kurulum–eğitim ve hızlı teknik destek.' %}
+                     </li>
+                  </ul>
+               </div>
+
+               <div class="tpslider__btn mt-30">
+                  <a class="tp-btn" href="{% url 'about' %}">
+                     {% trans 'Detaylı Bilgi' %}
+                  </a>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+</section>
+<!-- about-area-end -->

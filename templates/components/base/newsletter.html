@@ -1,0 +1,56 @@
+{% load i18n %}
+
+<!-- subscribe-area-start -->
+<div class="subscribe-area {{ bgclass }} mt-35">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-xxl-8 col-xl-10 col-lg-12 col-sm-12">
+                <div class="tpsubscribe__item">
+                    <div class="row">
+                        <div class="col-lg-6 col-md-12">
+                            <div class="tpsubscribe__content">
+                                <h5>
+                                    {% blocktrans trimmed %}
+                                    Size hangi konuda <b>yardımcı olabiliriz?</b> <br>
+                                   
+                                    {% endblocktrans %}
+                                </h5>
+                                <p>
+                                    {% blocktrans trimmed %}
+                                    WT Agro ayrıcalıkları, ürünleri ve daha fazlası hakkında bilgi almak için bize
+                                    ulaşın!
+                                    {% endblocktrans %}
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 col-md-12">
+                            <div class="p-relative">
+                                <ul class="newsletter-icons">
+                                    <li>
+                                        <a href="tel:{{ global_preferences.page__phone_number }}">
+                                            <i class="fa fa-phone"></i>
+                                            <span>{% trans "Telefon" %}</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="mailto:{{ global_preferences.page__email_address }}">
+                                            <i class="fa fa-envelope"></i>
+                                            <span>{% trans "Email" %}</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="{{ global_preferences.page__linkedin_link }}">
+                                            <i class="fab fa-linkedin"></i>
+                                            <span>{% trans "Linkedin" %}</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- subscribe-are-end -->

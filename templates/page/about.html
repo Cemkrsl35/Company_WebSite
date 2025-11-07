@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+{% load static %}
+{% load i18n %}
+{% load about %}
+
+
+{% block meta %}
+{% get_about_seo_obj as obj %}
+{% include "components/base/meta.html" %}
+{% endblock %}
+
+
+{% block content %}
+{% get_about_seo_obj as obj %}
+
+{% trans "Hakkımızda" as title %}
+{% include 'components/breadcrumb.html' with title=title %}
+
+{% include 'components/about/banner.html' %}
+
+{% include 'components/about/image_section.html' %}
+
+<!-- about-area-start -->
+<section class="about-area pt-25 pb-25">
+   <div class="container">
+      {{obj.content|safe}}
+   </div>
+</section>
+<!-- about-area-end -->
+
+
+
+{% endblock %}
+
+{% block newsletter %}
+{% include "components/base/newsletter.html" %}
+{% endblock newsletter %}

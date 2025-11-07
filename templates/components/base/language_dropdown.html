@@ -1,0 +1,21 @@
+{% load i18n %}
+{% load parler_tags %}
+
+{% get_current_language as LANGUAGE_CODE %}
+{% get_language_info for LANGUAGE_CODE as active_lang %}
+{% get_available_languages as LANGUAGES %}
+{% get_language_info_list for LANGUAGES as languages %}
+
+<div class="header__lang">
+    <span class="header__lang-select {% if in_navbar %}header__lang-select-borderless text-dark{% endif %}">
+        {{ active_lang.name_local }}
+        <i class="far fa-angle-down"></i>
+    </span>
+    <ul class="header__lang-submenu">
+        {% for language in languages %}
+        <li>
+            <a href="{% get_translated_url language.code %}">{{ language.name_local }}</a>
+        </li>
+        {% endfor %}
+    </ul>
+</div>

@@ -1,0 +1,21 @@
+{% load static %}
+{% load i18n %}
+
+<div class="tpproduct p-relative mb-20">
+    <a href="{% static 'assets/img/certificate.png' %}" target="_blank">
+        <div class="tpproduct__thumb p-relative text-center">
+           
+            <img src="{% static 'assets/img/certificate.png' %}" alt="">
+            
+        </div>
+        <div class="tpproduct__content text-center">
+            <h5 class="mb-20">
+                {{certificate.name}}
+            </h5>
+
+            <a href="{% static 'assets/img/certificate.png' %}" target="_blank" class="btn btn-success">
+                {% trans "GÖRÜNTÜLE" %}
+            </a>
+        </div>
+    </a>
+</div>

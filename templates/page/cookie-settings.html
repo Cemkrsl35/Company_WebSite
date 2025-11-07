@@ -1,0 +1,361 @@
+{% extends "base.html" %}
+{% load static %}
+{% load i18n %}
+
+{% block meta %}
+{% trans 'Çerez Ayarları' as seo_title %}
+{% include "components/base/meta.html" %}
+{% endblock %}
+
+
+{% block content %}
+<!-- breadcrumb-area-start -->
+<div class="breadcrumb__area pt-5 pb-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="tp-breadcrumb__content">
+                    <div class="tp-breadcrumb__list">
+                        <span class="tp-breadcrumb__active"><a href="{% url 'home' %}">{% trans 'Anasayfa' %}</a></span>
+                        <span class="dvdr">/</span>
+                        <span>{% trans 'Çerez Ayarları' %}</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- breadcrumb-area-end -->
+
+<!-- contact-area-start -->
+<section class="contact-area">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-6">
+                <div class="tpcontact-inner text-center mt-20">
+                    <img src="{% static 'assets/img/logo/wtagro_icon.png' %}" alt="" class="banner-logo-image">
+                    <div class="tpcontact-inner-text">
+                        <h5 class="tpcontact-inner-sub-title">{% trans 'Çerezler' %}</h5>
+                        <h5 class="tpcontact-inner-title mb-20">{% trans 'Çerez Ayarları' %}</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- contact-area-end -->
+
+<!-- Cookie Settings Section -->
+<section class="cookie-settings-section mb-50">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <div class="cookie-settings-content">
+                    <div class="alert alert-info">
+                        <h5><i class="fas fa-info-circle"></i> {% trans "Çerez Politikası Hakkında" %}</h5>
+                        <p>{% trans "Bu sayfa, web sitemizde kullanılan çerezler hakkında bilgi vermek ve tercihlerinizi yönetmenizi sağlamak için oluşturulmuştur." %}
+                        </p>
+                    </div>
+
+                    <div class="cookie-categories">
+                        <!-- Zorunlu Çerezler -->
+                        <div class="cookie-category mb-4">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h5 class="mb-0">
+                                        <i class="fas fa-shield-alt text-primary"></i>
+                                        {% trans "Zorunlu Çerezler" %}
+                                    </h5>
+                                </div>
+                                <div class="card-body">
+                                    <p>{% trans "Bu çerezler web sitesinin temel işlevlerini yerine getirmek için gereklidir ve devre dışı bırakılamaz." %}
+                                    </p>
+                                    <ul class="list-unstyled">
+                                        <li><strong>{% trans "Oturum çerezleri:" %}</strong>
+                                            {% trans "Giriş yapma ve güvenlik" %}</li>
+                                        <li><strong>{% trans "Fonksiyonel çerezler:" %}</strong>
+                                            {% trans "Dil tercihleri ve temel site işlevleri" %}</li>
+                                    </ul>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" checked disabled>
+                                        <label class="form-check-label">
+                                            {% trans "Zorunlu çerezler her zaman etkindir" %}
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Analytics Çerezler -->
+                        <div class="cookie-category mb-4">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h5 class="mb-0">
+                                        <i class="fas fa-chart-line text-success"></i>
+                                        {% trans "Analytics Çerezler" %}
+                                    </h5>
+                                </div>
+                                <div class="card-body">
+                                    <p>{% trans "Bu çerezler, web sitesinin nasıl kullanıldığını anlamamıza ve performansını iyileştirmemize yardımcı olur." %}
+                                    </p>
+                                    <ul class="list-unstyled">
+                                        <li><strong>{% trans "Google Analytics:" %}</strong>
+                                            {% trans "Ziyaretçi istatistikleri ve site kullanım analizi" %}</li>
+                                        <li><strong>{% trans "Facebook Pixel:" %}</strong>
+                                            {% trans "Reklam performansı takibi" %}</li>
+                                    </ul>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="analytics-cookies">
+                                        <label class="form-check-label" for="analytics-cookies">
+                                            {% trans "Analytics çerezlerini kabul ediyorum" %}
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Pazarlama Çerezler -->
+                        <div class="cookie-category mb-4">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h5 class="mb-0">
+                                        <i class="fas fa-bullhorn text-warning"></i>
+                                        {% trans "Pazarlama Çerezler" %}
+                                    </h5>
+                                </div>
+                                <div class="card-body">
+                                    <p>{% trans "Bu çerezler, size daha alakalı reklamlar göstermek için kullanılır." %}
+                                    </p>
+                                    <ul class="list-unstyled">
+                                        <li><strong>{% trans "Reklam çerezleri:" %}</strong>
+                                            {% trans "Kişiselleştirilmiş reklamlar" %}</li>
+                                        <li><strong>{% trans "Takip çerezleri:" %}</strong>
+                                            {% trans "Çapraz site takibi" %}</li>
+                                    </ul>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="marketing-cookies">
+                                        <label class="form-check-label" for="marketing-cookies">
+                                            {% trans "Pazarlama çerezlerini kabul ediyorum" %}
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cookie-actions mt-4">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <button id="save-preferences" class="btn btn-primary btn-lg w-100">
+                                    <i class="fas fa-save"></i> {% trans "Tercihleri Kaydet" %}
+                                </button>
+                            </div>
+                            <div class="col-md-6">
+                                <button id="reject-all" class="btn btn-outline-secondary btn-lg w-100">
+                                    <i class="fas fa-times"></i> {% trans "Tümünü Reddet" %}
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cookie-info mt-4">
+                        <div class="alert alert-light">
+                            <h6><i class="fas fa-clock"></i> {% trans "Çerez Süreleri" %}</h6>
+                            <p class="mb-2">
+                                {% trans "Çerez tercihleriniz 1 yıl boyunca saklanır. Bu süre sonunda tekrar tercih yapmanız gerekecektir." %}
+                            </p>
+                            <p class="mb-0"><strong>{% trans "Mevcut durum:" %}</strong> <span
+                                    id="current-status">{% trans "Kontrol ediliyor..." %}</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% include 'components/wtagro-contact.html' %}
+
+
+<style>
+    .cookie-settings-content {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .cookie-category .card {
+        border: 1px solid #e9ecef;
+        border-radius: 8px;
+    }
+
+    .cookie-category .card-header {
+        background-color: #f8f9fa;
+        border-bottom: 1px solid #e9ecef;
+        padding: 15px 20px;
+    }
+
+    .cookie-category .card-header h5 {
+        color: #333;
+        font-weight: 600;
+    }
+
+    .cookie-category .card-body {
+        padding: 20px;
+    }
+
+    .cookie-category .card-body ul li {
+        margin-bottom: 8px;
+        padding-left: 15px;
+        position: relative;
+    }
+
+    .cookie-category .card-body ul li:before {
+        content: "•";
+        position: absolute;
+        left: 0;
+        color: #007bff;
+    }
+
+    .form-check-input:checked {
+        background-color: #007bff;
+        border-color: #007bff;
+    }
+
+    .cookie-actions .btn {
+        margin-bottom: 10px;
+    }
+
+    @media (max-width: 768px) {
+        .cookie-settings-content {
+            padding: 20px;
+        }
+
+        .cookie-actions .btn {
+            margin-bottom: 15px;
+        }
+    }
+</style>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const analyticsCheckbox = document.getElementById('analytics-cookies');
+        const marketingCheckbox = document.getElementById('marketing-cookies');
+        const saveBtn = document.getElementById('save-preferences');
+        const rejectAllBtn = document.getElementById('reject-all');
+        const currentStatus = document.getElementById('current-status');
+
+        // Mevcut durumu kontrol et ve checkbox'ları ayarla
+        function loadCurrentPreferences() {
+            const consentStatus = window.CookieUtils.getConsentStatus();
+
+            if (consentStatus === 'accepted') {
+                analyticsCheckbox.checked = true;
+                marketingCheckbox.checked = true;
+                currentStatus.textContent = '{{ _("Tüm çerezler kabul edildi") }}';
+            } else if (consentStatus === 'rejected') {
+                analyticsCheckbox.checked = false;
+                marketingCheckbox.checked = false;
+                currentStatus.textContent = '{{ _("Tüm çerezler reddedildi") }}';
+            } else {
+                currentStatus.textContent = '{{ _("Henüz tercih yapılmadı") }}';
+            }
+        }
+
+        // Tercihleri kaydet
+        saveBtn.addEventListener('click', function () {
+            const analyticsAccepted = analyticsCheckbox.checked;
+            const marketingAccepted = marketingCheckbox.checked;
+
+            if (analyticsAccepted || marketingAccepted) {
+                // En az bir çerez türü kabul edildi
+                const consentData = {
+                    status: 'accepted',
+                    analytics: analyticsAccepted,
+                    marketing: marketingAccepted,
+                    timestamp: new Date().toISOString(),
+                    expires: new Date(Date.now() + (365 * 24 * 60 * 60 * 1000)).toISOString()
+                };
+
+                // localStorage'a kaydet
+                try {
+                    localStorage.setItem('wtagro_cookie_consent', JSON.stringify(consentData));
+                } catch (e) {
+                    console.warn('localStorage not available');
+                }
+
+                // Cookie olarak da kaydet
+                setCookie('wtagro_cookie_consent', JSON.stringify(consentData), 365);
+
+                // Analytics'i güncelle
+                if (analyticsAccepted) {
+                    window.CookieUtils.enableAnalytics();
+                }
+
+                currentStatus.textContent = '{{ _("Tercihler kaydedildi") }}';
+                window.CookieUtils.showToast('{{ _("Tercihleriniz başarıyla kaydedildi!") }}',
+                    'success');
+            } else {
+                // Hiçbir çerez kabul edilmedi
+                const consentData = {
+                    status: 'rejected',
+                    analytics: false,
+                    marketing: false,
+                    timestamp: new Date().toISOString(),
+                    expires: new Date(Date.now() + (365 * 24 * 60 * 60 * 1000)).toISOString()
+                };
+
+                try {
+                    localStorage.setItem('wtagro_cookie_consent', JSON.stringify(consentData));
+                } catch (e) {
+                    console.warn('localStorage not available');
+                }
+
+                setCookie('wtagro_cookie_consent', JSON.stringify(consentData), 365);
+
+                // Analytics'i devre dışı bırak
+                window.CookieUtils.disableAnalytics();
+
+                currentStatus.textContent = '{{ _("Tüm çerezler reddedildi") }}';
+                window.CookieUtils.showToast('{{ _("Tüm çerezler reddedildi.") }}', 'info');
+            }
+        });
+
+        // Tümünü reddet
+        rejectAllBtn.addEventListener('click', function () {
+            analyticsCheckbox.checked = false;
+            marketingCheckbox.checked = false;
+
+            const consentData = {
+                status: 'rejected',
+                analytics: false,
+                marketing: false,
+                timestamp: new Date().toISOString(),
+                expires: new Date(Date.now() + (365 * 24 * 60 * 60 * 1000)).toISOString()
+            };
+
+            try {
+                localStorage.setItem('wtagro_cookie_consent', JSON.stringify(consentData));
+            } catch (e) {
+                console.warn('localStorage not available');
+            }
+
+            setCookie('wtagro_cookie_consent', JSON.stringify(consentData), 365);
+
+            // Analytics'i devre dışı bırak
+            window.CookieUtils.disableAnalytics();
+
+            currentStatus.textContent = '{{ _("Tüm çerezler reddedildi") }}';
+            window.CookieUtils.showToast('{{ _("Tüm çerezler reddedildi.") }}', 'info');
+        });
+
+        function setCookie(name, value, days) {
+            window.CookieUtils.setCookie(name, value, days);
+        }
+
+        // Sayfa yüklendiğinde mevcut tercihleri yükle
+        loadCurrentPreferences();
+    });
+</script>
+{% endblock %}

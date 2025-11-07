@@ -1,0 +1,8 @@
+{% load i18n parler_tags %}
+
+{% for lang_code, title in LANGUAGES %}
+{% get_translated_url lang_code as tr_url %}
+{% if tr_url %}
+<link rel="alternate" hreflang="{{ lang_code }}" href="{{ tr_url }}" />
+{% endif %}
+{% endfor %}

@@ -1,0 +1,39 @@
+{% load static %} {% load i18n %}
+
+<!-- product-area-start -->
+<section class="product-area grey-bg pt-100 pb-0">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 text-center">
+        <div class="tpsection mb-50">
+          <div class="d-inline-block mb-4 p-3 rounded-circle" style="background: rgba(255,255,255,0.9); border: 3px solid #28a745; box-shadow: 0 8px 25px rgba(40, 167, 69, 0.3);">
+            <img
+              src="{% static 'assets/img/logo/logo.png' %}"
+              alt="WT Agro Logo"
+              class="banner-logo-image"
+              style="width: 60px; height: auto;"
+            />
+          </div>
+
+          <h4 class="tpsection__title mt-3 mb-4" style="font-size: 42px; font-weight: 700; color: #2c3e50; text-shadow: 0 2px 4px rgba(0,0,0,.1);">
+            {% trans 'Ürünlerimizi Keşfedin' %}
+          </h4>
+          <div class="mx-auto" style="max-width: 700px;">
+            <p class="lead mb-4" style="font-size: 20px; line-height: 1.8; color: #495057; font-weight: 500;">
+              {% blocktrans trimmed %} 
+              Akıllı sulama sistemleri, damlama ve yağmurlama boruları, gübreleme üniteleri ve modern tarım ekipmanlarımızla; üretimden lojistiğe kadar ihtiyacınıza özel çözümler sunuyoruz! 
+              {% endblocktrans %}
+            </p>
+            <div class="d-inline-block px-4 py-2 rounded-pill" style="background: linear-gradient(45deg, #e8f5e8, #f0f9f0); border: 2px solid #28a745;">
+              <span style="font-size: 18px; margin-right: 8px;">🌱</span>
+              <span class="text-success fw-bold">Doğa Dostu Tarım Çözümleri</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    {% include "components/products/product-categories.html" %}
+  </div>
+</section>
+<!-- product-area-end -->

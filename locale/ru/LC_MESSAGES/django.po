@@ -1,0 +1,1235 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-09-02 15:21+0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || "
+"(n%100>=11 && n%100<=14)? 2 : 3);\n"
+
+#: career/admin.py:13 page/admin/about.py:14 page/admin/about.py:24
+#: page/admin/about.py:34 page/admin/certificates.py:13
+#: page/admin/contact.py:13
+msgid "Sayfa Bilgileri"
+msgstr ""
+
+#: career/admin.py:14 page/admin/about.py:13 page/admin/about.py:23
+#: page/admin/about.py:33 page/admin/blogs.py:13 page/admin/catalogs.py:13
+#: page/admin/certificates.py:14 page/admin/contact.py:14 page/admin/gdpr.py:14
+#: page/admin/products.py:13 page/admin/products.py:22
+#: page/admin/products.py:47
+msgid "Banner Bilgileri"
+msgstr ""
+
+#: career/admin.py:15 page/admin/about.py:15 page/admin/about.py:25
+#: page/admin/about.py:35 page/admin/blogs.py:14 page/admin/blogs.py:46
+#: page/admin/catalogs.py:14 page/admin/certificates.py:15
+#: page/admin/contact.py:15 page/admin/gdpr.py:15 page/admin/home.py:14
+#: page/admin/products.py:14 page/admin/products.py:23
+#: page/admin/products.py:48
+msgid "Seo Bilgileri"
+msgstr ""
+
+#: career/models.py:15 page/models/about.py:19 page/models/about.py:36
+#: page/models/about.py:53 page/models/contact.py:15
+msgid "Sayfa Görseli"
+msgstr ""
+
+#: career/models.py:22 career/models.py:23
+msgid "Kariyer Sayfası"
+msgstr ""
+
+#: career/models.py:30 templates/page/careers.html:64
+msgid "Adı"
+msgstr ""
+
+#: career/models.py:31 templates/page/careers.html:72
+msgid "Soyadı"
+msgstr ""
+
+#: career/models.py:32 templates/components/base/newsletter.html:37
+#: templates/components/forms/contact-form.html:23
+#: templates/page/careers.html:82
+msgid "Email"
+msgstr ""
+
+#: career/models.py:33 page/dynamic_preferences_registry.py:17
+#: templates/page/careers.html:90
+msgid "Telefon Numarası"
+msgstr ""
+
+#: career/models.py:34 templates/page/careers.html:100
+msgid "Pozisyon"
+msgstr ""
+
+#: career/models.py:35 templates/page/careers.html:108
+msgid "Mesaj"
+msgstr ""
+
+#: career/models.py:36 templates/page/careers.html:116
+msgid "CV"
+msgstr ""
+
+#: career/models.py:39
+msgid "Oluşturulma Tarihi"
+msgstr ""
+
+#: career/models.py:43
+msgid "Güncellenme Tarihi"
+msgstr ""
+
+#: career/models.py:45
+msgid "Okundu"
+msgstr ""
+
+#: career/models.py:48
+msgid "Kariyer Başvurusu"
+msgstr ""
+
+#: career/models.py:49
+msgid "Kariyer Başvuruları"
+msgstr ""
+
+#: career/urls.py:7
+msgid "kariyer/"
+msgstr ""
+
+#: career/views.py:18
+msgid "Başvurunuz başarıyla gönderildi! En kısa sürede size dönüş yapacağız."
+msgstr ""
+
+#: career/views.py:29
+msgid ""
+"Başvurunuz gönderilirken hata oluştu! Lütfen bilgilerinizi kontrol edin."
+msgstr ""
+
+#: wtagro_web/settings/base/main.py:117
+msgid "Türkçe"
+msgstr ""
+
+#: wtagro_web/settings/base/main.py:118
+msgid "English"
+msgstr ""
+
+#: wtagro_web/settings/base/main.py:119
+msgid "Russian"
+msgstr ""
+
+#: wtagro_web/settings/base/main.py:120
+msgid "Arabic"
+msgstr ""
+
+#: page/admin/blogs.py:21 page/admin/blogs.py:34 page/admin/products.py:32
+#: page/admin/products.py:74
+msgid "Content"
+msgstr ""
+
+#: page/admin/gdpr.py:13 page/admin/home.py:13
+msgid "İçerik Bilgisi"
+msgstr ""
+
+#: page/dynamic_preferences_registry.py:25
+msgid "Email Adresi"
+msgstr ""
+
+#: page/dynamic_preferences_registry.py:33
+msgid "Adres"
+msgstr ""
+
+#: page/dynamic_preferences_registry.py:41
+msgid "Facebook Linki"
+msgstr ""
+
+#: page/dynamic_preferences_registry.py:49
+msgid "İnstagram Linki"
+msgstr ""
+
+#: page/dynamic_preferences_registry.py:57
+msgid "Whatsapp Link"
+msgstr ""
+
+#: page/dynamic_preferences_registry.py:65
+msgid "Linkedin Link"
+msgstr ""
+
+#: page/forms.py:17
+msgid "İsminiz"
+msgstr ""
+
+#: page/forms.py:18
+msgid "Email Adresiniz"
+msgstr ""
+
+#: page/forms.py:21
+msgid "Yorumunuzu buraya yazın..."
+msgstr ""
+
+#: page/models/about.py:16 page/models/certificates.py:16
+msgid "Sayfa İçeriği"
+msgstr ""
+
+#: page/models/about.py:23 page/models/about.py:24
+msgid "Hakkımızda Sayfası"
+msgstr ""
+
+#: page/models/about.py:40 page/models/about.py:41
+msgid "Tarihçe Sayfası"
+msgstr ""
+
+#: page/models/about.py:57 page/models/about.py:58
+msgid "SSS Sayfası"
+msgstr ""
+
+#: page/models/about.py:66
+msgid "Soru"
+msgstr ""
+
+#: page/models/about.py:67
+msgid "Cevap"
+msgstr ""
+
+#: page/models/about.py:71
+msgid "Sıkça Sorulan Soru"
+msgstr ""
+
+#: page/models/about.py:72
+msgid "Sıkça Sorulan Sorular"
+msgstr ""
+
+#: page/models/blogs.py:20 page/models/blogs.py:21
+msgid "Blog Sayfası SEO"
+msgstr ""
+
+#: page/models/blogs.py:29 page/models/home.py:28 page/models/products.py:45
+#: page/models/products.py:82 templates/components/forms/contact-form.html:28
+msgid "Başlık"
+msgstr ""
+
+#: page/models/blogs.py:30 page/models/products.py:46
+msgid "URL Uzantısı"
+msgstr ""
+
+#: page/models/blogs.py:37
+msgid "Blog Kategorisi"
+msgstr ""
+
+#: page/models/blogs.py:38
+msgid "Blog Kategorileri"
+msgstr ""
+
+#: page/models/blogs.py:51
+msgid "Title"
+msgstr ""
+
+#: page/models/blogs.py:52 page/models/products.py:83
+msgid "Slug"
+msgstr ""
+
+#: page/models/blogs.py:53 page/models/home.py:29
+msgid "Açıklama"
+msgstr ""
+
+#: page/models/blogs.py:54
+msgid "Content Body"
+msgstr ""
+
+#: page/models/blogs.py:62 page/models/products.py:90
+msgid "Kategori"
+msgstr ""
+
+#: page/models/blogs.py:65
+msgid "Blog Görseli"
+msgstr ""
+
+#: page/models/blogs.py:67
+msgid "Görüntülenme Sayısı"
+msgstr ""
+
+#: page/models/blogs.py:70 page/models/blogs.py:95
+msgid "Blog"
+msgstr ""
+
+#: page/models/blogs.py:71
+msgid "Bloglar"
+msgstr ""
+
+#: page/models/blogs.py:96
+msgid "İsim *"
+msgstr ""
+
+#: page/models/blogs.py:97
+msgid "Email *"
+msgstr ""
+
+#: page/models/blogs.py:98
+msgid "Yorum *"
+msgstr ""
+
+#: page/models/blogs.py:99
+msgid "Onaylandı mı?"
+msgstr ""
+
+#: page/models/blogs.py:102
+msgid "Blog Yorum"
+msgstr ""
+
+#: page/models/blogs.py:103
+msgid "Blog Yorumlar"
+msgstr ""
+
+#: page/models/catalogs.py:18 page/models/catalogs.py:19
+msgid "Kataloglar Sayfası"
+msgstr ""
+
+#: page/models/catalogs.py:26
+msgid "Katalog Adı"
+msgstr ""
+
+#: page/models/catalogs.py:27
+msgid "Katalog Görseli"
+msgstr ""
+
+#: page/models/catalogs.py:28
+msgid "Katalog PDF Dosyası"
+msgstr ""
+
+#: page/models/catalogs.py:29 page/models/certificates.py:34
+#: page/models/products.py:58 page/models/products.py:96
+msgid "Sıralama"
+msgstr ""
+
+#: page/models/catalogs.py:30 page/models/certificates.py:35
+#: page/models/products.py:65 page/models/products.py:97
+msgid "Aktif mi?"
+msgstr ""
+
+#: page/models/catalogs.py:33
+msgid "Katalog"
+msgstr ""
+
+#: page/models/catalogs.py:34 templates/components/base/footer.html:41
+#: templates/components/base/navbar.html:44
+msgid "Kataloglar"
+msgstr ""
+
+#: page/models/certificates.py:15
+msgid "Sayfa Başlığı"
+msgstr ""
+
+#: page/models/certificates.py:22 page/models/certificates.py:23
+msgid "Sertifikalar Sayfası"
+msgstr ""
+
+#: page/models/certificates.py:30
+msgid "Sertifika Adı"
+msgstr ""
+
+#: page/models/certificates.py:32
+msgid "Sertifika Görseli"
+msgstr ""
+
+#: page/models/certificates.py:38
+msgid "Sertifika"
+msgstr ""
+
+#: page/models/certificates.py:39 templates/components/base/footer.html:40
+#: templates/components/base/navbar.html:27
+msgid "Sertifikalar"
+msgstr ""
+
+#: page/models/common.py:8 page/models/common.py:12
+msgid "Anahtar Kelime"
+msgstr ""
+
+#: page/models/common.py:13
+msgid "Anahtar Kelimeler"
+msgstr ""
+
+#: page/models/common.py:20
+msgid "SEO Başlığı"
+msgstr ""
+
+#: page/models/common.py:21
+msgid "Meta Açıklaması"
+msgstr ""
+
+#: page/models/common.py:27
+msgid "Meta Anahtar Kelimeler"
+msgstr ""
+
+#: page/models/contact.py:22 page/models/contact.py:23
+msgid "İletişim Sayfası"
+msgstr ""
+
+#: page/models/faqs.py:11
+msgid "FAQ Title"
+msgstr ""
+
+#: page/models/faqs.py:12
+msgid "FAQ Description"
+msgstr ""
+
+#: page/models/faqs.py:24 page/models/faqs.py:25
+msgid "FAQ Page SEO"
+msgstr ""
+
+#: page/models/faqs.py:33
+msgid "Question"
+msgstr ""
+
+#: page/models/faqs.py:34
+msgid "Answer"
+msgstr ""
+
+#: page/models/faqs.py:41
+msgid "About Page"
+msgstr ""
+
+#: page/models/faqs.py:48
+msgid "Why Us Page"
+msgstr ""
+
+#: page/models/faqs.py:55
+msgid "FAQ Page"
+msgstr ""
+
+#: page/models/faqs.py:62
+msgid "Consultation Page"
+msgstr ""
+
+#: page/models/faqs.py:69
+msgid "Property List Page"
+msgstr ""
+
+#: page/models/faqs.py:76
+msgid "Buy Page"
+msgstr ""
+
+#: page/models/faqs.py:83
+msgid "Rent Page"
+msgstr ""
+
+#: page/models/faqs.py:90
+msgid "Design List Page"
+msgstr ""
+
+#: page/models/faqs.py:94
+msgid "Frequently Asked Question"
+msgstr ""
+
+#: page/models/faqs.py:95
+msgid "Frequently Asked Questions"
+msgstr ""
+
+#: page/models/gdpr.py:11
+msgid "İçerik"
+msgstr ""
+
+#: page/models/gdpr.py:17 page/models/gdpr.py:18
+msgid "KVKK Sayfası"
+msgstr ""
+
+#: page/models/home.py:16 page/models/home.py:17
+msgid "Anasayfa SEO"
+msgstr ""
+
+#: page/models/home.py:23
+msgid "Üst Başlık"
+msgstr ""
+
+#: page/models/home.py:31
+msgid "Resim"
+msgstr ""
+
+#: page/models/home.py:32
+msgid "Sıra"
+msgstr ""
+
+#: page/models/home.py:33
+msgid "Detay Linki"
+msgstr ""
+
+#: page/models/home.py:34
+msgid "Aktif Mi?"
+msgstr ""
+
+#: page/models/home.py:37
+#, python-format
+msgid "Anasayfa Slider %s"
+msgstr ""
+
+#: page/models/home.py:40
+msgid "Anasayfa Slider"
+msgstr ""
+
+#: page/models/home.py:41
+msgid "Anasayfa Sliders"
+msgstr ""
+
+#: page/models/products.py:19 page/models/products.py:20
+msgid "Ürün Kategorileri Sayfası"
+msgstr ""
+
+#: page/models/products.py:33 page/models/products.py:34
+msgid "Ürün Listesi Sayfası"
+msgstr ""
+
+#: page/models/products.py:44
+msgid "Etiket"
+msgstr ""
+
+#: page/models/products.py:51
+msgid "Navigasyon içerisinde mi?"
+msgstr ""
+
+#: page/models/products.py:54
+msgid "Anasayfa içerisinde mi?"
+msgstr ""
+
+#: page/models/products.py:56
+msgid "Buton rengi"
+msgstr ""
+
+#: page/models/products.py:60
+msgid "Kategori Görseli"
+msgstr ""
+
+#: page/models/products.py:71
+msgid "Ürün Kategorisi"
+msgstr ""
+
+#: page/models/products.py:72
+msgid "Ürün Kategorileri"
+msgstr ""
+
+#: page/models/products.py:94
+msgid "Ürün Görseli"
+msgstr ""
+
+#: page/models/products.py:100
+msgid "Ürün"
+msgstr ""
+
+#: page/models/products.py:101 templates/components/base/footer.html:39
+msgid "Ürünler"
+msgstr ""
+
+#: page/urls.py:8
+msgid "hakkimizda/"
+msgstr ""
+
+#: page/urls.py:9
+msgid "tarihce/"
+msgstr ""
+
+#: page/urls.py:10
+msgid "sss/"
+msgstr ""
+
+#: page/urls.py:12 page/urls.py:17
+msgid "urun-kategorileri/"
+msgstr ""
+
+#: page/urls.py:22
+msgid "urun-kategorileri/<slug:slug>/"
+msgstr ""
+
+#: page/urls.py:26
+msgid "urunler/"
+msgstr ""
+
+#: page/urls.py:27
+msgid "sertifikalar/"
+msgstr ""
+
+#: page/urls.py:28
+msgid "kataloglar/"
+msgstr ""
+
+#: page/urls.py:29
+msgid "gundem/"
+msgstr ""
+
+#: page/urls.py:30
+msgid "gundem/<slug>/"
+msgstr ""
+
+#: page/urls.py:31
+msgid "iletisim/"
+msgstr ""
+
+#: page/urls.py:32
+msgid "kvkk/"
+msgstr ""
+
+#: page/urls.py:33
+msgid "cerez-ayarlari/"
+msgstr ""
+
+#: page/views.py:156
+msgid "Yorumunuz gönderilirken hata oluştu: Recaptcha doğrulaması başarısız!"
+msgstr ""
+
+#: page/views.py:164
+msgid "Yorumunuz başarıyla gönderildi!"
+msgstr ""
+
+#: page/views.py:168
+msgid "Yorumunuz gönderilirken hata oluştu!"
+msgstr ""
+
+#: templates/admin/filter.html:2
+#, python-format
+msgid " By %(filter_title)s "
+msgstr ""
+
+#: templates/base.html:116
+msgid "Çerezler kabul edildi. Teşekkürler!"
+msgstr ""
+
+#: templates/base.html:117
+msgid "Çerezler reddedildi."
+msgstr ""
+
+#: templates/components/about/facilities.html:14
+msgid "Araştırıyor, geliştiriyor ve üretiyoruz!"
+msgstr ""
+
+#: templates/components/about/facilities.html:17
+msgid ""
+"Fine Food Bursa Yenişehir ve Afyon Emirdağ'daki üretim tesislerimizle, "
+"yüksek kaliteli dondurulmuş sebze, meyve ve patates ürünleri üretiyoruz."
+msgstr ""
+
+#: templates/components/about/facilities.html:23
+msgid ""
+"Kalite ve gıda sağlığına verdiğimiz önemle, müşterilerimizin talepleri ve "
+"beklentilerine özel ürünlerimizi burada üretiyoruz."
+msgstr ""
+
+#: templates/components/about/facilities.html:39
+msgid "BURSA/YENİŞEHİR ÜRETİM TESİSİ"
+msgstr ""
+
+#: templates/components/about/facilities.html:44
+msgid ""
+"Adres: Marmaracık Köyü, Büyükgöl Mevkii Bursa Karayolu 28.Km No:242 (16900) "
+"Yenişehir / BURSA / TÜRKİYE"
+msgstr ""
+
+#: templates/components/about/facilities.html:52
+#: templates/components/about/facilities.html:100
+#: templates/components/about/facilities.html:149
+#: templates/components/about/facilities.html:197
+msgid "Tel: +90 224 795 10 80"
+msgstr ""
+
+#: templates/components/about/facilities.html:59
+#: templates/components/about/facilities.html:107
+#: templates/components/about/facilities.html:156
+#: templates/components/about/facilities.html:204
+msgid "Email: info@wtagro.com.tr"
+msgstr ""
+
+#: templates/components/about/facilities.html:67
+#: templates/components/about/facilities.html:115
+#: templates/components/about/facilities.html:164
+#: templates/components/about/facilities.html:212
+msgid "Haritada görüntüle"
+msgstr ""
+
+#: templates/components/about/facilities.html:87
+msgid "AFYON/EMİRDAĞ ÜRETİM TESİSİ"
+msgstr ""
+
+#: templates/components/about/facilities.html:92
+msgid ""
+"Adres: Emirdağ Organize Sanayi Böl. 7. Cad. No:4 Emirdağ / AFYONKARAHİSAR / "
+"TÜRKİYE"
+msgstr ""
+
+#: templates/components/about/facilities.html:136
+msgid "BURSA/ULUKÖY ÜRETİM TESİSİ"
+msgstr ""
+
+#: templates/components/about/facilities.html:141
+msgid "Adres: Ulucami Mah. Uluköy Cad. No:1 Yenişehir/Bursa/Türkiye"
+msgstr ""
+
+#: templates/components/about/facilities.html:184
+msgid "Genel Merkez"
+msgstr ""
+
+#: templates/components/about/facilities.html:189
+msgid "Adres: Mithatpaşa Mah. Gökşin Sok. No:5/1 Eyüpsultan/İstanbul/Türkiye"
+msgstr ""
+
+#: templates/components/base/cookie_consent.html:6
+msgid "Çerez Politikası"
+msgstr ""
+
+#: templates/components/base/cookie_consent.html:7
+msgid ""
+"Bu web sitesi deneyiminizi geliştirmek için çerezleri kullanmaktadır. "
+"Sitemizi kullanmaya devam ederek, gizlilik politikamızı ve çerez "
+"kullanımımızı kabul etmiş olursunuz."
+msgstr ""
+
+#: templates/components/base/cookie_consent.html:10
+msgid "Kabul Et"
+msgstr ""
+
+#: templates/components/base/cookie_consent.html:11
+msgid "Reddet"
+msgstr ""
+
+#: templates/components/base/footer.html:12
+msgid "FINE FOOD"
+msgstr ""
+
+#: templates/components/base/footer.html:16
+msgid ""
+"Fine Food, 1994'ten beri Göztepe Ailesi tarafından işletilen bir dondurulmuş "
+"gıda şirketidir. Türkiye'nin en büyük dondurulmuş meyve, sebze ve patates "
+"üreticisi olarak öne çıkar."
+msgstr ""
+
+#: templates/components/base/footer.html:26
+#: templates/components/forms/contact-form.html:4
+msgid "Size Nasıl Yardımcı Olabiliriz?"
+msgstr ""
+
+#: templates/components/base/footer.html:27
+msgid "Detaylı Bilgi İçin Bize Ulaşın:"
+msgstr ""
+
+#: templates/components/base/footer.html:35
+msgid "Site Haritası"
+msgstr ""
+
+#: templates/components/base/footer.html:38
+#: templates/components/base/navbar.html:23 templates/page/about.html:16
+msgid "Hakkımızda"
+msgstr ""
+
+#: templates/components/base/footer.html:42
+#: templates/components/base/navbar.html:45 templates/page/blog-details.html:21
+msgid "Gündem"
+msgstr ""
+
+#: templates/components/base/footer.html:43
+#: templates/components/base/navbar.html:46 templates/page/contact.html:23
+msgid "İletişim"
+msgstr ""
+
+#: templates/components/base/footer.html:50
+msgid "Gizlilik Politikası"
+msgstr ""
+
+#: templates/components/base/footer.html:53
+msgid "KVKK"
+msgstr ""
+
+#: templates/components/base/footer.html:54
+msgid "Telif Hakkı"
+msgstr ""
+
+#: templates/components/base/footer.html:55
+#: templates/page/cookie-settings.html:6 templates/page/cookie-settings.html:21
+#: templates/page/cookie-settings.html:39
+msgid "Çerez Ayarları"
+msgstr ""
+
+#: templates/components/base/header.html:16
+#: templates/components/base/mobile_sidebar.html:45
+#: templates/components/base/navbar.html:28 templates/page/faq.html:17
+msgid "SSS"
+msgstr ""
+
+#: templates/components/base/header.html:17
+#: templates/components/base/mobile_sidebar.html:46
+#: templates/page/careers.html:23
+msgid "Kariyer"
+msgstr ""
+
+#: templates/components/base/meta.html:2
+msgid "Fine Food"
+msgstr ""
+
+#: templates/components/base/mobile_sidebar.html:34
+msgid "Kapat"
+msgstr ""
+
+#: templates/components/base/mobile_sidebar.html:37
+#: templates/components/base/navbar.html:56
+msgid "Ürün Ara"
+msgstr ""
+
+#: templates/components/base/navbar.html:25
+#: templates/page/about_history.html:15
+msgid "Tarihçe"
+msgstr ""
+
+#: templates/components/base/navbar.html:32
+#: templates/page/products/product-categories.html:14
+msgid "Ürünlerimiz"
+msgstr ""
+
+#: templates/components/base/newsletter.html:13
+msgid "Size hangi konuda <b>yardımcı olabiliriz?</b>"
+msgstr ""
+
+#: templates/components/base/newsletter.html:18
+msgid ""
+"Fine Food ayrıcalıkları, ürünleri ve daha fazlası hakkında bilgi almak için "
+"bize ulaşın!"
+msgstr ""
+
+#: templates/components/base/newsletter.html:31
+#: templates/components/forms/contact-form.html:33
+msgid "Telefon"
+msgstr ""
+
+#: templates/components/base/newsletter.html:43
+msgid "Linkedin"
+msgstr ""
+
+#: templates/components/blogs/blog-categories.html:7
+msgid "Gündem Kategorileri"
+msgstr ""
+
+#: templates/components/blogs/blog-comment-form.html:4
+msgid "Yeni Bir Yorum Yapın"
+msgstr ""
+
+#: templates/components/blogs/blog-comment-form.html:5
+msgid "Yorumlarınızı paylaştığınız e-posta adresi görüntülenmeyecektir."
+msgstr ""
+
+#: templates/components/blogs/blog-comment-form.html:15
+#: templates/components/forms/contact-form.html:18
+msgid "Adınız ve Soyadınız"
+msgstr ""
+
+#: templates/components/blogs/blog-comment-form.html:20
+msgid "E-mail"
+msgstr ""
+
+#: templates/components/blogs/blog-comment-form.html:26
+msgid "Yorumunuzu bu alana yazabilirsiniz..."
+msgstr ""
+
+#: templates/components/blogs/blog-comment-form.html:34
+msgid "KVKK kapsamında bilgilerimi FINE FOOD ile paylaşmayı kabul ediyorum."
+msgstr ""
+
+#: templates/components/blogs/blog-comment-form.html:41
+msgid "Yorum Yap"
+msgstr ""
+
+#: templates/components/blogs/blog-comments.html:5
+msgid "Yorumlarınızı Paylaşın"
+msgstr ""
+
+#: templates/components/blogs/blog-item.html:17
+#: templates/components/home/blogs.html:43
+msgid "Devamını Oku"
+msgstr ""
+
+#: templates/components/blogs/recent-blogs.html:7
+msgid "Güncel Bloglar"
+msgstr ""
+
+#: templates/components/breadcrumb.html:11 templates/page/blog-details.html:19
+#: templates/page/careers.html:21 templates/page/contact.html:21
+#: templates/page/cookie-settings.html:19
+msgid "Anasayfa"
+msgstr ""
+
+#: templates/components/catalog-item.html:17
+#: templates/components/certificate-item.html:17
+msgid "GÖRÜNTÜLE"
+msgstr ""
+
+#: templates/components/wtagro-contact.html:6 templates/page/catalogs.html:48
+#: templates/page/certificates.html:51
+msgid ""
+"Fine Food hakkında daha fazla bilgi almak için <br><strong>bize "
+"ulaşabilirsiniz!</strong>"
+msgstr ""
+
+#: templates/components/forms/contact-form.html:5
+msgid ""
+"Aşağıda yer alan formu doldurarak bize ulaşabilirsiniz. En kısa sürede size "
+"ulaşacağız."
+msgstr ""
+
+#: templates/components/forms/contact-form.html:38
+msgid "Mesajınız..."
+msgstr ""
+
+#: templates/components/forms/contact-form.html:45
+#, python-format
+msgid ""
+"Lütfen kişisel verilerinizin <a href=\"%(kvkk_url)s\">KVKK</a> kapsamında "
+"paylaşılmasını onaylayın."
+msgstr ""
+
+#: templates/components/forms/contact-form.html:52
+msgid "Gönder"
+msgstr ""
+
+#: templates/components/home/about.html:22
+msgid "Önce Müşteri Memnuniyeti!"
+msgstr ""
+
+#: templates/components/home/about.html:24
+msgid ""
+"Geçmişi 1960 yılına kadar uzanan Fine Food, 1994 yılında “dondurulmuş gıda” "
+"üretmek üzere kurulmuş bir aile şirketidir. Kuruluş öncesi dönemde taze "
+"meyve-sebze sektörünün her evresini başarı ile icra etmiş olan Göztepe "
+"ailesi; Fine Food ile tüm bilgi birikimini dondurulmuş gıda sektörüne "
+"taşımıştır. Kuruluşundan günümüze dondurulmuş gıda sektörünün her alanında "
+"öncülüğünü hedefleyen ve bunu gerçekleştiren Fine Food; sahip olduğu 3 "
+"üretim tesisiyle ülkemizin en büyük dondurulmuş üretim ve depolama "
+"kapasitesine sahip şirketidir."
+msgstr ""
+
+#: templates/components/home/about.html:35
+msgid "Sürdürülebilir tarım ile güvenilir üretim sağlıyoruz."
+msgstr ""
+
+#: templates/components/home/about.html:37
+msgid ""
+"Müsterilerimizin ihtiyaclari özelinde üretim ve lojistik çözümler sunuyoruz."
+msgstr ""
+
+#: templates/components/home/about.html:39
+msgid ""
+"Yarım yüzyılı aşkın tecrübemiz ile araştırıyor, geliştiriyor ve üretiyoruz."
+msgstr ""
+
+#: templates/components/home/about.html:44
+#: templates/components/home/slider.html:22
+msgid "Detaylı Bilgi"
+msgstr ""
+
+#: templates/components/home/blogs.html:11
+msgid "FINE FOOD GÜNDEM"
+msgstr ""
+
+#: templates/components/home/blogs.html:13
+msgid ""
+"Sağlıklı beslenme, dondurulmuş gıdalar, pratik tarifler ve dondurulmuş gıda "
+"teknolojileri ve çok daha fazlası hakkında sizleri bilgilendirmek için Fine "
+"Food Blog'u oluşturduk."
+msgstr ""
+
+#: templates/components/home/catalogs.html:13
+msgid "Yaklaşımımız: Kaliteli bir üretim <br> ve gıda güvenliği!"
+msgstr ""
+
+#: templates/components/home/catalogs.html:18
+msgid ""
+"Üst yönetim, gida güvenliği ve kalite sistemlerine bağlıdır; aynı zamanda "
+"bunun işleyişine entegre edilmesine kararlıdır. <br> Gida Güvenliği ve "
+"Kalite Politikası, Fine Food'un tüm çalışanlarına bildirilir ve görülebilir. "
+"Üst yönetim, bu politikada belitilen hususların sağlandığından emin olmak "
+"için tüm ekip üyeleriyle birlikte iş birliği içerisinde çalışır."
+msgstr ""
+
+#: templates/components/home/catalogs.html:30
+msgid "Sertifikalarımız"
+msgstr ""
+
+#: templates/components/home/catalogs.html:31
+msgid "E-Kataloglar"
+msgstr ""
+
+#: templates/components/home/products.html:12
+msgid "Ürünlerimizi Keşfedin"
+msgstr ""
+
+#: templates/components/home/products.html:13
+msgid ""
+"Dondurulmuş sebze, meyve ve patates çeşitlerimizle beklentilerinize özel "
+"üretim, paketleme ve lojistik çözümleri sunuyoruz!"
+msgstr ""
+
+#: templates/components/products/catalogs.html:12
+msgid "Ürün Kataloglarımızı incelediniz mi?"
+msgstr ""
+
+#: templates/components/products/catalogs.html:17
+msgid ""
+"Gurme ürünlerimizi detaylı incelemek için kataloglarımızı inceleyin. En "
+"taze, en seçkin ve en özgün tatları bir araya getirdik."
+msgstr ""
+
+#: templates/components/products/catalogs.html:32
+msgid "E-Katalogları İncele"
+msgstr ""
+
+#: templates/page/about_history.html:29
+msgid "Kuruldu"
+msgstr ""
+
+#: templates/page/about_history.html:40
+msgid "Dondurulmuş Gıda Üretimine Başladı"
+msgstr ""
+
+#: templates/page/about_history.html:51
+msgid "125 Ülkede Hizmette."
+msgstr ""
+
+#: templates/page/about_history.html:62
+msgid "Patates üretimine başladı."
+msgstr ""
+
+#: templates/page/about_history.html:73
+msgid "Yerli ve Milli Üretimde Türkiye Öncüsü"
+msgstr ""
+
+#: templates/page/blog-details.html:65
+msgid "Sosyal Medyada Paylaş"
+msgstr ""
+
+#: templates/page/blog-details.html:78
+msgid "Önceki Gönderi"
+msgstr ""
+
+#: templates/page/blog-details.html:86
+msgid "Sonraki Gönderi"
+msgstr ""
+
+#: templates/page/careers.html:42
+msgid "Kariyer Fırsatları"
+msgstr ""
+
+#: templates/page/careers.html:43
+msgid "Fine Food ailesine katılmak için aşağıdaki formu doldurun."
+msgstr ""
+
+#: templates/page/careers.html:124
+msgid "Başvuru Gönder"
+msgstr ""
+
+#: templates/page/cookie-settings.html:38
+msgid "Çerezler"
+msgstr ""
+
+#: templates/page/cookie-settings.html:55
+msgid "Çerez Politikası Hakkında"
+msgstr ""
+
+#: templates/page/cookie-settings.html:56
+msgid ""
+"Bu sayfa, web sitemizde kullanılan çerezler hakkında bilgi vermek ve "
+"tercihlerinizi yönetmenizi sağlamak için oluşturulmuştur."
+msgstr ""
+
+#: templates/page/cookie-settings.html:67
+msgid "Zorunlu Çerezler"
+msgstr ""
+
+#: templates/page/cookie-settings.html:71
+msgid ""
+"Bu çerezler web sitesinin temel işlevlerini yerine getirmek için gereklidir "
+"ve devre dışı bırakılamaz."
+msgstr ""
+
+#: templates/page/cookie-settings.html:74
+msgid "Oturum çerezleri:"
+msgstr ""
+
+#: templates/page/cookie-settings.html:75
+msgid "Giriş yapma ve güvenlik"
+msgstr ""
+
+#: templates/page/cookie-settings.html:76
+msgid "Fonksiyonel çerezler:"
+msgstr ""
+
+#: templates/page/cookie-settings.html:77
+msgid "Dil tercihleri ve temel site işlevleri"
+msgstr ""
+
+#: templates/page/cookie-settings.html:82
+msgid "Zorunlu çerezler her zaman etkindir"
+msgstr ""
+
+#: templates/page/cookie-settings.html:95
+msgid "Analytics Çerezler"
+msgstr ""
+
+#: templates/page/cookie-settings.html:99
+msgid ""
+"Bu çerezler, web sitesinin nasıl kullanıldığını anlamamıza ve performansını "
+"iyileştirmemize yardımcı olur."
+msgstr ""
+
+#: templates/page/cookie-settings.html:102
+msgid "Google Analytics:"
+msgstr ""
+
+#: templates/page/cookie-settings.html:103
+msgid "Ziyaretçi istatistikleri ve site kullanım analizi"
+msgstr ""
+
+#: templates/page/cookie-settings.html:104
+msgid "Facebook Pixel:"
+msgstr ""
+
+#: templates/page/cookie-settings.html:105
+msgid "Reklam performansı takibi"
+msgstr ""
+
+#: templates/page/cookie-settings.html:110
+msgid "Analytics çerezlerini kabul ediyorum"
+msgstr ""
+
+#: templates/page/cookie-settings.html:123
+msgid "Pazarlama Çerezler"
+msgstr ""
+
+#: templates/page/cookie-settings.html:127
+msgid "Bu çerezler, size daha alakalı reklamlar göstermek için kullanılır."
+msgstr ""
+
+#: templates/page/cookie-settings.html:130
+msgid "Reklam çerezleri:"
+msgstr ""
+
+#: templates/page/cookie-settings.html:131
+msgid "Kişiselleştirilmiş reklamlar"
+msgstr ""
+
+#: templates/page/cookie-settings.html:132
+msgid "Takip çerezleri:"
+msgstr ""
+
+#: templates/page/cookie-settings.html:133
+msgid "Çapraz site takibi"
+msgstr ""
+
+#: templates/page/cookie-settings.html:138
+msgid "Pazarlama çerezlerini kabul ediyorum"
+msgstr ""
+
+#: templates/page/cookie-settings.html:150
+msgid "Tercihleri Kaydet"
+msgstr ""
+
+#: templates/page/cookie-settings.html:155
+msgid "Tümünü Reddet"
+msgstr ""
+
+#: templates/page/cookie-settings.html:163
+msgid "Çerez Süreleri"
+msgstr ""
+
+#: templates/page/cookie-settings.html:165
+msgid ""
+"Çerez tercihleriniz 1 yıl boyunca saklanır. Bu süre sonunda tekrar tercih "
+"yapmanız gerekecektir."
+msgstr ""
+
+#: templates/page/cookie-settings.html:167
+msgid "Mevcut durum:"
+msgstr ""
+
+#: templates/page/cookie-settings.html:168
+msgid "Kontrol ediliyor..."
+msgstr ""
+
+#: templates/page/cookie-settings.html:256
+msgid "Tüm çerezler kabul edildi"
+msgstr ""
+
+#: templates/page/cookie-settings.html:260
+#: templates/page/cookie-settings.html:320
+#: templates/page/cookie-settings.html:349
+msgid "Tüm çerezler reddedildi"
+msgstr ""
+
+#: templates/page/cookie-settings.html:262
+msgid "Henüz tercih yapılmadı"
+msgstr ""
+
+#: templates/page/cookie-settings.html:296
+msgid "Tercihler kaydedildi"
+msgstr ""
+
+#: templates/page/cookie-settings.html:297
+msgid "Tercihleriniz başarıyla kaydedildi!"
+msgstr ""
+
+#: templates/page/cookie-settings.html:321
+#: templates/page/cookie-settings.html:350
+msgid "Tüm çerezler reddedildi."
+msgstr ""
+
+#: templates/page/products/product-categories.html:26
+msgid "Hangi ürün kategorimizi <br> keşfetmek istersiniz?"
+msgstr ""
+
+#: templates/page/products/product-categories.html:44
+msgid "ÜRÜNLERİ GÖRÜNTÜLE"
+msgstr ""
+
+#: templates/page/products/product-list.html:34
+#, python-format
+msgid "Toplam %(objects_count)s adet ürün gösteriliyor."
+msgstr ""
+
+#: templates/page/products/product-list.html:165
+msgid ""
+"Ürünlerimiz hakkinda daha fazla bilgi almak için <br><strong>bize "
+"ulaşabilirsiniz!</strong>"
+msgstr ""
+
+#: utils/models.py:17 utils/models.py:34
+msgid "Banner Başlığı"
+msgstr ""
+
+#: utils/models.py:20 utils/models.py:38
+msgid "Banner Adı"
+msgstr ""
+
+#: utils/models.py:42
+msgid "Banner Açıklaması"
+msgstr ""
+
+#: utils/models.py:48
+msgid "Banner Görseli"
+msgstr ""
+
+#: utils/recaptcha.py:19
+msgid "Recaptcha doğrulaması başarısız! "
+msgstr ""
+
+#: utils/recaptcha.py:33
+msgid "Recaptcha doğrulaması başarısız!"
+msgstr ""
+
+#: utils/views.py:142
+msgid "Mesajınız gönderilirken hata oluştu!"
+msgstr ""
+
+#: utils/views.py:147
+msgid ""
+"Mesajınız başarıyla gönderildi! Size en kısa sürede geri dönüş yapacağız"
+msgstr ""

@@ -1,0 +1,72 @@
+{% load i18n %}
+{% load static %}
+
+<!-- footer-area-start -->
+<footer>
+    <div class="tpfooter__area tpfooter__border theme-bg-2">
+        <div class="tpfooter__top pt-140 pb-15">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+                        <div class="tpfooter__widget footer-2-col-1 mb-50">
+                            <h4 class="tpfooter__widget-title">{% trans 'WT Agro' %}</h4>
+                            <img src="{% static 'assets/img/logo/logo.png' %}" alt="WT Agro"
+                                class="footer-logo">
+                            <p>
+                                {% blocktrans trimmed %}
+                                WT Agro, modern tarım teknolojileri ve sürdürülebilir tarım uygulamaları ile çiftçilerimize güvenilir ve modern tarım çözümleri sunar.
+                                {% endblocktrans %}
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+                        <div class="tpfooter__widget footer-2-col-2 mb-50">
+                            <h4 class="tpfooter__widget-title">{% trans 'Size Nasıl Yardımcı Olabiliriz?' %}</h4>
+                            <p>{% trans 'Detaylı Bilgi İçin Bize Ulaşın:' %}</p>
+                            <a class="tpfooter__phone-num" href="tel:{{ global_preferences.page__phone_number }}">
+                                {{ global_preferences.page__phone_number }}
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-xl-2 col-lg-4 col-md-4 col-sm-4">
+                        <div class="tpfooter__widget footer-2-col-3 mb-50">
+                            <h4 class="tpfooter__widget-title">{% trans 'Site Haritası' %}</h4>
+                            <div class="tpfooter__widget-links">
+                                <ul>
+                                    <li><a href="{% url 'about' %}">{% trans 'Hakkımızda' %}</a></li>
+                                    <li><a href="{% url 'product_categories' %}">{% trans 'Ürünler' %}</a></li>
+                                  
+                                    <li><a href="{% url 'catalogs' %}">{% trans 'Kataloglar' %}</a></li>
+                                 
+                                    <li><a href="{% url 'contact' %}">{% trans 'İletişim' %}</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-2 col-lg-3 col-md-4 col-sm-4">
+                        <div class="tpfooter__widget footer-2-col-3 mb-50">
+                            <h4 class="tpfooter__widget-title">{% trans 'Gizlilik Politikası' %}</h4>
+                            <div class="tpfooter__widget-links">
+                                <ul>
+                                    <li><a href="{% url 'kvkk' %}">{% trans 'KVKK' %}</a></li>
+                                    <li><a href="{% url 'kvkk' %}">{% trans 'Telif Hakkı' %}</a></li>
+                                    <li><a href="{% url 'cookie_settings' %}">{% trans 'Çerez Ayarları' %}</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="tpfooter___bottom pt-40 pb-40">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12 col-sm-12">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- footer-area-end -->
